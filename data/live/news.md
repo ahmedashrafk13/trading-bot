@@ -1,6 +1,6 @@
-# v9 news check - 2026-11-28 18:02 UTC
+# v9 news check - 2026-11-28 18:12 UTC
 
-Coins: ADAUSDT, AVAXUSDT, LINKUSDT | hold window 8h | sources ok: 9/10
+Coins: AVAXUSDT, LINKUSDT | hold window 8h | sources ok: 9/10
 SOURCES DOWN (check by WebSearch): binance_delist (URLError)
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
