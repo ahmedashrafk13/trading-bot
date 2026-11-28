@@ -768,3 +768,8 @@
 - Decision: approve all - news check 0 RED/0 AMBER (10/10 sources), no event risk.
 - Fills: DOT short 176.9 @ 0.6662, maker (1/1); no blocks, no stop problems.
 - P&L since v9 start $+15.34 (+7.7% of budget).
+
+## 2026-11-28 18:02 UTC
+- Strategy: close ADA short, open AVAX long $104 (z -1.52), hold LINK short ~$109 (z +1.55).
+- Decision: approve unchanged - 0 RED/0 AMBER (binance_delist feed down; majors only).
+- Fills: 3/3 maker; no BLOCKED, no STOP PROBLEM. P&L since v9 start $+23.58.
