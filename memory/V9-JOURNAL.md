@@ -779,3 +779,9 @@
 - Decision: approve unchanged (0 RED/AMBER; binance_delist feed down, no relevance to major perps).
 - Fills: none needed (gap below min order); both positions carry stops. Maker share 79% lifetime.
 - P&L since v9 start: +$23.64 (+11.8% of budget).
+
+## 2026-11-29 00:12 UTC
+- Strategy: short LINK $122 (z +1.60), short LTC $128 (z +1.61); close AVAX long (z -1.46, back inside band).
+- Decision: approve unchanged (0 RED/AMBER; binance_delist feed down again, not relevant to these majors).
+- Fills: AVAX close maker; LINK +1.5 add and LTC 2.9 open went taker after re-quotes (1/3 maker this run, 79% lifetime). No BLOCKED, no STOP PROBLEM; LINK SL 9.88, LTC SL 47.9.
+- P&L since v9 start: +$24.87 (+12.4% of budget).
