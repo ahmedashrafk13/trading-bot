@@ -797,3 +797,9 @@
 - Decision: approve unchanged (0 RED/AMBER; binance_delist feed down again, irrelevant for these majors). No own trades.
 - Fills: LINK close taker, TRX 1042 open maker (1/2 maker this run, 78% lifetime); LTC gap below min order. No BLOCKED, no STOP PROBLEM; TRX SL 0.2691, LTC SL 47.9.
 - P&L since v9 start: +$25.67 (+12.8% of budget).
+
+## 2026-11-29 18:12 UTC (18:00 bar)
+- Strategy: hold short LTC $133 (z +1.80), close long TRX (z -1.48, back inside band); all else flat.
+- Decision: approve unchanged (0 RED/AMBER; binance_delist feed down again, irrelevant for these majors). No own trades.
+- Fills: TRX 1042 close maker (1/1 maker, 79% lifetime); LTC gap below min order. No BLOCKED, no STOP PROBLEM; LTC SL 47.9.
+- P&L since v9 start: +$23.18 (+11.6% of budget).

@@ -1,8 +1,7 @@
 {
-  "run_id": "2026-11-29 12:12",
+  "run_id": "2026-11-29 18:12",
   "decisions": [
-    {"symbol": "LTCUSDT", "action": "approve", "reason": "crowd long-heavy z+1.85, 0 RED/AMBER, no event risk in hold"},
-    {"symbol": "TRXUSDT", "action": "approve", "reason": "crowd short-heavy z-1.54, 0 RED/AMBER; binance_delist feed down but TRX is a major, no delisting risk"}
+    {"symbol": "LTCUSDT", "action": "approve", "reason": "crowd long-heavy z=1.80, no event risk found (0 RED/0 AMBER; binance_delist feed down but LTC is a major)"}
   ],
   "claude_trades": [],
   "keep": []
