@@ -342,3 +342,29 @@ the 09-27 06:00 close)
 - Ops (owner, URGENT, repeated 4 weeks): the scheduler / PC uptime is now the measurable cost - ~19 pts of return vs paper over 60d. No runs since 11-20 18:13 UTC. Options: keep the PC awake, or move the 6h routine to an always-on host / cloud schedule.
 - P5 (tooling, open): score stale-hold hours and missed bars in `scorecard` so the live-vs-paper gap is attributed in $.
 - P1, P2, P4 (open, unchanged).
+
+## 2026-11-29 — week 10 (v9 live since 2026-09-24 15:54 UTC, ~65.7d; review ran ~08:40 UTC, on time)
+
+**Measure**
+- P&L since v9 start: **+$25.86 (+12.9% of budget)**; this week **+$20.91** (from +$4.95 at 11-22). From peak: -$1.01 (new high this week).
+- Open: LINK short $122 (uPnL +$5.23, SL 9.88), LTC short $125 (uPnL +$1.91, SL 47.9).
+- Scorecard: 172 runs / 2088 decisions (+20 runs). Strategy alone **+$67.91** gross (was +$45.49; week +$22.42), with Claude +$66.84, **value-add -$1.07** (87 changed, 38 helped) - unchanged since 10-19; all `approve*0.96` margin scaling, 0 discretionary, 0 NEWS:.
+- Maker-fill share **79% over 360 groups** (assumed 70%).
+- Paper (frozen, vol 0.80, 2.4x): 30d **+63.3%** (DD -7.7%), 60d **+38.9%** (DD -27.0%), 90d **+34.5%** (DD -27.0%).
+- Live vs paper: live +12.9% over ~66d vs paper 60d +38.9% → gap **~26 pts** (was ~19.5). This week live +$20.91 ≈ scored strategy-alone +$22.42 → when runs happen, live tracks the strategy; the gap is bars never traded (+ fees/funding, P5).
+
+**Judge**
+- 90d paper +34.5% > -25% → inside (above) tested range, **no EDGE ALERT**.
+- Loss guard: not triggered (+12.9%).
+- Maker share 79% ≥ 40% → fee assumption holds.
+- **Live far below paper (5th week).** Not overrides (-$1.07, all margin scaling) and not fills (79% maker). Cause: missed runs. This week 18 of 28 bars traded (was ~12): missed 11-22 18, 11-24 00/06, 11-26 00/06, 11-27 00, 11-28 00/06/12, 11-29 06; several runs 1-5h late (11-23 00/12, 11-24 12, 11-25 00/12, 11-26 12, 11-27 06). Improving, still ~36% missed.
+- Value-add negative over 172 runs, entirely margin-scaling noise (P4) → no "override less" lesson; no overrides exist.
+- NEWS-driven line: 0 overrides, $0. `binance_delist` feed down again (URLError on most runs 11-24..11-29; 9/10 sources ok at review).
+- Note: a hot month (paper 30d +63%) does not change the plan of ~+20-25%/yr with -40..-50% DDs.
+
+**Proposals (owner decides; none enacted)**
+- Strategy: **no change proposed** - paper is well above the tested range's middle; no lab evidence for a change.
+- Ops (owner, URGENT, repeated 5 weeks): missed bars are the measurable cost (~26 pts vs paper over 60d). 00:00/06:00 UTC bars are missed most (PKT 05:00/11:00 - PC asleep / app closed?). Options: keep the PC awake, or move the 6h routine to an always-on host / cloud schedule.
+- Ops (dev task, not a scheduled-run edit): `binance_delist` source in `scripts/news_check.py` failing again (URLError) - check the URL / endpoint.
+- P5 (tooling, open): score stale-hold hours and missed bars in `scorecard` so the live-vs-paper gap is attributed in $.
+- P1, P2, P4 (open, unchanged).
