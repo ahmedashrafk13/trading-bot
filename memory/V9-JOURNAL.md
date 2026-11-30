@@ -809,3 +809,9 @@
 - Decision: approve unchanged, traded straight to current plan, no catch-up trades (0 RED/AMBER, 10/10 sources ok). No own trades.
 - Fills: LTC 2.9 close taker, TRX 1129 open maker (1/2 maker this run, 78% lifetime). No BLOCKED, no STOP PROBLEM; TRX SL 0.2678.
 - P&L since v9 start: +$26.51 (+13.3% of budget).
+
+## 2026-11-30 18:12 UTC (18:00 bar, on time)
+- Strategy: all 12 flat; close long TRX $334 (z -1.45, back inside band). Near-misses: AVAX -1.49, LTC +1.43, BTC +1.39.
+- Decision: approve unchanged (0 RED/AMBER, 10/10 sources ok). No own trades.
+- Fills: TRX 1129 close @0.2961 maker (1/1 maker, 78% lifetime). No BLOCKED, no STOP PROBLEM; book now flat.
+- P&L since v9 start: +$26.55 (+13.3% of budget).
