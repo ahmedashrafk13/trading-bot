@@ -1,7 +1,1 @@
-{
-  "run_id": "2026-12-01 15:19",
-  "decisions": [
-    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd long-heavy z=+2.08, news 0 RED/0 AMBER; bybit_announcements feed down, WebSearch found no DOGE delisting/maintenance"},
-    {"symbol": "TRXUSDT", "action": "approve", "reason": "close long: z -1.18 back inside band; late run, trade straight to plan"}
-  ]
-}
+{"run_id": "2026-12-01 18:47", "decisions": [], "claude_trades": [], "keep": []}

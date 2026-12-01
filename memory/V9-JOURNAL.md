@@ -827,3 +827,9 @@
 - Decision: approve unchanged (0 RED/AMBER; bybit_announcements feed down, WebSearch found no DOGE/TRX delisting/maintenance). No own trades; traded straight to plan, no catch-up.
 - Fills: TRX 1338 close @0.2896 maker, DOGE 2235 short @0.05889 maker (2/2 maker, 79% lifetime). No BLOCKED, no STOP PROBLEM; DOGE SL 0.06442.
 - P&L since v9 start: +$24.07 (+12.0% of budget).
+
+## 2026-12-01 18:47 UTC (18:00 bar, late ~47m)
+- Strategy: all 12 flat; close DOGE short (z +1.37, back inside band). Near-miss: DOGE +1.37, BTC -1.27.
+- Decision: approve unchanged (news 10/10 sources ok, 0 RED/AMBER). No own trades, nothing kept.
+- Fills: DOGE 2235 close @0.05943 maker (1/1 maker, 79% lifetime). No BLOCKED, no STOP PROBLEM; book flat.
+- P&L since v9 start: +$22.78 (+11.4% of budget); from peak -$4.10.

@@ -2171,3 +2171,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-01 15:19,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-01 15:19,TRXUSDT,0.00,0.00,approve,close long: z -1.18 back inside band; late run; trade straight to plan,1338,0.2896,1.0,0.08525
 2026-12-01 15:19,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,DOGEUSDT,0.00,0.00,approve,,2235,0.05943,1.0,0.02922
+2026-12-01 18:47,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,LINKUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 18:47,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000

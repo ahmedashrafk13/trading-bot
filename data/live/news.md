@@ -1,7 +1,6 @@
-# v9 news check - 2026-12-01 15:20 UTC
+# v9 news check - 2026-12-01 18:47 UTC
 
-Coins: DOGEUSDT, TRXUSDT | hold window 8h | sources ok: 9/10
-SOURCES DOWN (check by WebSearch): bybit_announcements (TimeoutError)
+Coins: DOGEUSDT | hold window 8h | sources ok: 10/10
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
 
