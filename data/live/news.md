@@ -1,7 +1,7 @@
-# v9 news check - 2026-12-01 00:37 UTC
+# v9 news check - 2026-12-01 15:20 UTC
 
-Coins: TRXUSDT | hold window 8h | sources ok: 9/10
-SOURCES DOWN (check by WebSearch): binance_delist (URLError)
+Coins: DOGEUSDT, TRXUSDT | hold window 8h | sources ok: 9/10
+SOURCES DOWN (check by WebSearch): bybit_announcements (TimeoutError)
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
 

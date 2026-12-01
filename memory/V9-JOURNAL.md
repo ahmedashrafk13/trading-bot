@@ -821,3 +821,9 @@
 - Decision: approve unchanged (0 RED/AMBER; binance_delist feed down, WebSearch found no TRX delisting/event risk). No own trades.
 - Fills: TRX 1338 open @0.2914 maker (1/1 maker, 78% lifetime). No BLOCKED, no STOP PROBLEM; TRX SL 0.2638.
 - P&L since v9 start: +$26.73 (+13.4% of budget).
+
+## 2026-12-01 15:19 UTC (12:00 bar, LATE ~3h19m; 06:00 bar MISSED - TRX long held through it)
+- Strategy: short DOGE $131 (z +2.08); close long TRX (z -1.18, back inside band); other 10 flat. Near-miss: TRX -1.18, LTC +1.12.
+- Decision: approve unchanged (0 RED/AMBER; bybit_announcements feed down, WebSearch found no DOGE/TRX delisting/maintenance). No own trades; traded straight to plan, no catch-up.
+- Fills: TRX 1338 close @0.2896 maker, DOGE 2235 short @0.05889 maker (2/2 maker, 79% lifetime). No BLOCKED, no STOP PROBLEM; DOGE SL 0.06442.
+- P&L since v9 start: +$24.07 (+12.0% of budget).

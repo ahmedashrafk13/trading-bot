@@ -2159,3 +2159,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-01 00:37,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-01 00:37,TRXUSDT,390.16,390.16,approve,crowd short-heavy z=-1.51; news 0 RED/0 AMBER; no TRX event risk found (binance_delist feed down; TRX is a major; no delist news),1338,0.2914,1.0,0.08578
 2026-12-01 00:37,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,DOGEUSDT,-131.41,-131.41,approve,crowd long-heavy z=+2.08; news 0 RED/0 AMBER; bybit_announcements feed down; WebSearch found no DOGE delisting/maintenance,2235,0.05889,1.0,0.02896
+2026-12-01 15:19,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,LINKUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-01 15:19,TRXUSDT,0.00,0.00,approve,close long: z -1.18 back inside band; late run; trade straight to plan,1338,0.2896,1.0,0.08525
+2026-12-01 15:19,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
