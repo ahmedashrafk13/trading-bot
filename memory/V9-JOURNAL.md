@@ -815,3 +815,9 @@
 - Decision: approve unchanged (0 RED/AMBER, 10/10 sources ok). No own trades.
 - Fills: TRX 1129 close @0.2961 maker (1/1 maker, 78% lifetime). No BLOCKED, no STOP PROBLEM; book now flat.
 - P&L since v9 start: +$26.55 (+13.3% of budget).
+
+## 2026-12-01 00:37 UTC (00:00 bar, run ~37 min after close)
+- Strategy: long TRX $390 (z -1.51, funding -0.09%/8h paid to longs); other 11 flat. Near-misses: AVAX -1.42, LTC +1.30, BTC +1.23.
+- Decision: approve unchanged (0 RED/AMBER; binance_delist feed down, WebSearch found no TRX delisting/event risk). No own trades.
+- Fills: TRX 1338 open @0.2914 maker (1/1 maker, 78% lifetime). No BLOCKED, no STOP PROBLEM; TRX SL 0.2638.
+- P&L since v9 start: +$26.73 (+13.4% of budget).

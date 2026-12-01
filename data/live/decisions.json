@@ -1,1 +1,6 @@
-{"run_id": "2026-11-30 18:12", "decisions": [], "claude_trades": [], "keep": []}
+{
+  "run_id": "2026-12-01 00:37",
+  "decisions": [
+    {"symbol": "TRXUSDT", "action": "approve", "reason": "crowd short-heavy z=-1.51, news 0 RED/0 AMBER, no TRX event risk found (binance_delist feed down; TRX is a major, no delist news)"}
+  ]
+}
