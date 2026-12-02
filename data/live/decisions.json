@@ -1,5 +1,1 @@
-{"run_id": "2026-12-02 12:55", "decisions": [
- {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd long-heavy z=1.71, no RED/AMBER flags"},
- {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z=-2.27, no RED/AMBER flags"},
- {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z=1.63, no RED/AMBER flags; binance_delist feed down but all three are majors"}
-], "claude_trades": [], "keep": []}
+{"run_id": "2026-12-02 18:12", "decisions": [], "claude_trades": [], "keep": []}

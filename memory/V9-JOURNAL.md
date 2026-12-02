@@ -839,3 +839,9 @@
 - Decision: approve unchanged (0 RED/AMBER, 9/10 sources; binance_delist feed down - ADA/LINK/DOT are majors, no delisting risk assumed). No own trades, nothing kept; traded straight to plan, no catch-up.
 - Fills: LINK 14 long @8.982, DOT 200.3 short @0.6668, ADA 807 short @0.1489 (3/3 maker, 79% lifetime). No BLOCKED, no STOP PROBLEM; SL LINK 8.124 / DOT 0.7296 / ADA 0.1631.
 - P&L since v9 start: +$22.72 (+11.4% of budget); from peak ~-$4.1.
+
+## 2026-12-02 18:12 UTC (18:00 bar, on time)
+- Strategy: short ADA $120 (z +2.13), long LINK $126 (z -2.61), short DOT $134 (z +1.62); other 9 flat. Near-miss: DOGE +1.15.
+- Decision: approve unchanged (0 RED/AMBER, 10/10 sources incl. binance_delist). No own trades, nothing kept.
+- Fills: none - all three legs already held from the 12:00 run within min-order gap (0 orders). No BLOCKED, no STOP PROBLEM; SL LINK 8.124 / DOT 0.7296 / ADA 0.1631. Maker share 79% lifetime.
+- P&L since v9 start: +$24.31 (+12.2% of budget); from peak ~-$2.7.

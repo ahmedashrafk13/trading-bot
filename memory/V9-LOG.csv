@@ -2195,3 +2195,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-02 12:55,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-02 12:55,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-02 12:55,DOTUSDT,-133.51,-133.51,approve,crowd long-heavy z=1.63; no RED/AMBER flags; binance_delist feed down but all three are majors,200.3,0.6668,1.0,0.02938
+2026-12-02 18:12,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,DOGEUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,ADAUSDT,-120.22,-120.22,approve,,0,0,,0.00000
+2026-12-02 18:12,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,LINKUSDT,126.30,126.30,approve,,0,0,,0.00000
+2026-12-02 18:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-02 18:12,DOTUSDT,-133.51,-133.51,approve,,0,0,,0.00000
