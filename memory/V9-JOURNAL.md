@@ -833,3 +833,9 @@
 - Decision: approve unchanged (news 10/10 sources ok, 0 RED/AMBER). No own trades, nothing kept.
 - Fills: DOGE 2235 close @0.05943 maker (1/1 maker, 79% lifetime). No BLOCKED, no STOP PROBLEM; book flat.
 - P&L since v9 start: +$22.78 (+11.4% of budget); from peak -$4.10.
+
+## 2026-12-02 12:55 UTC (12:00 bar, late ~48m; 12-02 00:00 and 06:00 bars MISSED - book was flat through them)
+- Strategy: short ADA $120 (z +1.71), long LINK $126 (z -2.27), short DOT $134 (z +1.63); other 9 flat. Near-miss: DOGE +1.21.
+- Decision: approve unchanged (0 RED/AMBER, 9/10 sources; binance_delist feed down - ADA/LINK/DOT are majors, no delisting risk assumed). No own trades, nothing kept; traded straight to plan, no catch-up.
+- Fills: LINK 14 long @8.982, DOT 200.3 short @0.6668, ADA 807 short @0.1489 (3/3 maker, 79% lifetime). No BLOCKED, no STOP PROBLEM; SL LINK 8.124 / DOT 0.7296 / ADA 0.1631.
+- P&L since v9 start: +$22.72 (+11.4% of budget); from peak ~-$4.1.

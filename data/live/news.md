@@ -1,6 +1,7 @@
-# v9 news check - 2026-12-01 18:47 UTC
+# v9 news check - 2026-12-02 12:55 UTC
 
-Coins: DOGEUSDT | hold window 8h | sources ok: 10/10
+Coins: ADAUSDT, LINKUSDT, DOTUSDT | hold window 8h | sources ok: 9/10
+SOURCES DOWN (check by WebSearch): binance_delist (URLError)
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
 
