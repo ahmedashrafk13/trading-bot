@@ -851,3 +851,9 @@
 - Decision: approve unchanged (0 RED/AMBER, 10/10 sources incl. binance_delist; NFP Fri 13:30 is +28h, outside hold). Late run: traded straight to plan, no catch-up. No own trades, nothing kept.
 - Fills: 7 groups, 6 maker / 1 taker (SOL) = 86% maker; closed ADA short, trimmed DOT short + LINK long, opened BTC/DOGE/BNB/SOL shorts. BTC 0.001 lot = $55 vs $90 target (lot step). No BLOCKED, no STOP PROBLEM.
 - P&L since v9 start: +$29.00 (+14.5% of budget); at peak. Lifetime maker share 79%.
+
+## 2026-12-03 15:18 UTC (12:00 bar, LATE ~3h18m)
+- Strategy: short BTC $103 (z +2.24), SOL $90 (+2.88), BNB $107 (+1.62), DOT $92 (+1.77); long LINK $89 (z -2.13); DOGE -> flat (z 1.12). Market -7..-12% 24h (BTC 28-month low ~$52K on quantum-security headlines).
+- Decision: approve unchanged (0 RED/AMBER, 10/10 sources incl. binance_delist; NFP Fri 13:30 is +22h, outside hold). Late run: traded straight to plan, no catch-up. No own trades, nothing kept.
+- Fills: 5 groups, 2 maker (SOL, BNB adds) / 3 taker (DOGE close, LINK + DOT adds) = 40% maker. BTC stays 0.001 ($54 vs $103 target, lot step). No BLOCKED, no STOP PROBLEM; all 5 positions carry SL. execute was accidentally re-run once (0 fills); its duplicate V9-LOG rows were removed.
+- P&L since v9 start: +$31.89 (+15.9% of budget); lifetime maker share 78%.
