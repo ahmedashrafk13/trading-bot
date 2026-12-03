@@ -2231,3 +2231,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-03 15:18,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-03 15:18,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-03 15:18,DOTUSDT,-91.82,-91.82,approve,,25.1,0.644,0.0,0.00978
+2026-12-03 18:12,BTCUSDT,-107.65,-107.65,approve,crowd long-heavy into sell-off; 0 RED/AMBER; NFP +19h outside hold,0.001,52028.6,0.0,0.03148
+2026-12-03 18:12,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,SOLUSDT,0.00,0.00,approve,,1.3,67.04,1.0,0.01917
+2026-12-03 18:12,BNBUSDT,-116.49,-116.49,approve,crowd long-heavy; no event risk found,0.02,509,1.0,0.00224
+2026-12-03 18:12,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,DOGEUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,LINKUSDT,93.06,93.06,approve,crowd short-heavy; no event risk found,0.7,8.476,1.0,0.00131
+2026-12-03 18:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-03 18:12,DOTUSDT,0.00,0.00,approve,,144,0.635,1.0,0.02012
