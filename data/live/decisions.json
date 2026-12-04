@@ -1,10 +1,5 @@
-{
-  "run_id": "2026-12-03 18:12",
-  "decisions": [
-    {"symbol": "BTCUSDT", "action": "approve", "reason": "crowd long-heavy into sell-off; 0 RED/AMBER, NFP +19h outside hold"},
-    {"symbol": "BNBUSDT", "action": "approve", "reason": "crowd long-heavy, no event risk found"},
-    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy, no event risk found"}
-  ],
-  "claude_trades": [],
-  "keep": []
-}
+{"run_id": "2026-12-04 09:34", "decisions": [
+  {"symbol": "BTCUSDT", "action": "approve", "reason": "crowd long-heavy z+2.38; NFP 13:30 UTC is after the 12:00 re-decide"},
+  {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-2.13; no coin-specific event risk"},
+  {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+2.10; no RED flags"}
+]}

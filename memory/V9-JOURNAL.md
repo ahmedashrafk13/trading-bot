@@ -863,3 +863,9 @@
 - Decision: approve unchanged (0 RED/AMBER, 10/10 sources; NFP Fri 13:30 is +19h, outside hold). No own trades, nothing kept.
 - Fills: 5 groups, 4 maker (SOL + DOT closes, LINK + BNB adds) / 1 taker (BTC add to 0.002) = 80% maker. No BLOCKED, no STOP PROBLEM; all 3 positions carry SL.
 - P&L since v9 start: +$34.46 (+17.2% of budget); lifetime maker share 78%.
+
+## 2026-12-04 09:34 UTC (06:00 bar, ~3.5h LATE; 00:00 bar run missed)
+- Strategy: short BTC $108 (z +2.38), DOT $90 (z +2.10); long LINK $93 (z -2.13); BNB (z 1.00) -> flat. Market -1..-9% 24h.
+- Decision: approve unchanged. 0 RED, 3 AMBER = NFP/AHE/unemployment 13:30 UTC, after the 12:00 re-decide so outside this hold; coindesk feed down (9/10), binance_delist ok. No own trades, nothing kept. Late run traded straight to plan, no catch-up.
+- Fills: 2 groups, 1 maker (BNB close) / 1 taker (DOT open short 149.4) = 50% maker. BTC/LINK already at target. No BLOCKED, no STOP PROBLEM; all 3 positions carry SL.
+- P&L since v9 start: +$38.92 (+19.5% of budget); lifetime maker share 78%.
