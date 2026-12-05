@@ -875,3 +875,9 @@
 - Decision: approve unchanged. 1 RED (BNB) = false positive (Bybit 0G token migration on BNB Chain, 27h old, not BNBUSDT maintenance); 0 AMBER. Sources down: binance_delist, coindesk (8/10); WebSearch found no hack/delisting/exchange event behind the sell-off, all majors. No own trades, nothing kept; late run traded straight to plan.
 - Fills: 8 groups, 6 maker (BTC + DOT closes, BNB/XRP/DOGE/AVAX opens) / 2 taker (LINK, LTC) = 75% maker. TRX BLOCKED by margin_cap ($118.95 > $100) - rail working. No STOP PROBLEM; all 6 longs carry SL.
 - P&L since v9 start: +$66.94 (+33.5% of budget); lifetime maker share 78%.
+
+## 2026-12-05 18:12 UTC (18:00 bar, on time)
+- Strategy: long XRP $94 (z -3.9), DOGE $76 (-2.99), LINK $87 (-1.83), TRX $195 (-1.89); BNB (-1.43), AVAX (-1.43), LTC (-1.34) dropped below threshold -> close. Market still -5..-18% 24h (BTC sell-off since 12-03: quantum-security headlines + liquidations).
+- Decision: approve unchanged. 1 RED (BNB) = same false positive (0G token migration on BNB Chain, 32h old); 0 AMBER. Sources down: binance_delist, coindesk (8/10); WebSearch: no delisting/hack for held coins; Saturday, no macro print in hold (FOMC 12-09 outside). No own trades, nothing kept.
+- Fills: 7 groups (BNB/AVAX/LTC closes, XRP/DOGE/LINK/TRX opens), 6 maker / 1 taker (LTC close) = ~86% maker. No BLOCKED (TRX filled in full this time), no STOP PROBLEM; all 4 longs carry SL.
+- P&L since v9 start: +$77.90 (+39.0% of budget); lifetime maker share 78% over 407 groups.

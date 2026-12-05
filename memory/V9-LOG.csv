@@ -2267,3 +2267,27 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-05 13:24,LTCUSDT,54.22,54.22,approve,,1.7,31.87,0.0,0.03278
 2026-12-05 13:24,TRXUSDT,138.00,138.00,approve,crowd short-heavy; no event risk found,0,0,,0.00000
 2026-12-05 13:24,DOTUSDT,0.00,0.00,approve,,149.4,0.4783,1.0,0.01572
+2026-12-05 18:12,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,BNBUSDT,0.00,0.00,approve,,0.15,432.14,1.0,0.01426
+2026-12-05 18:12,XRPUSDT,93.93,93.93,approve,crowd very short (z -3.9); no event risk; weekend; no macro print in hold,37.7,0.7374,1.0,0.00612
+2026-12-05 18:12,DOGEUSDT,76.32,76.32,approve,crowd short-heavy (z -3.0); no coin-specific risk found,505,0.04434,1.0,0.00493
+2026-12-05 18:12,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,AVAXUSDT,0.00,0.00,approve,,10.1,5.377,1.0,0.01195
+2026-12-05 18:12,LINKUSDT,86.63,86.63,approve,z -1.83; no event risk,3.6,7.349,1.0,0.00582
+2026-12-05 18:12,LTCUSDT,0.00,0.00,approve,,1.7,32.39,0.0,0.03331
+2026-12-05 18:12,TRXUSDT,195.14,195.14,approve,z -1.89; no delisting/maintenance found,759,0.2569,1.0,0.04290
+2026-12-05 18:12,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,XRPUSDT,93.93,93.93,approve,crowd very short (z -3.9); no event risk; weekend; no macro print in hold,0,0,,0.00000
+2026-12-05 18:12,DOGEUSDT,76.32,76.32,approve,crowd short-heavy (z -3.0); no coin-specific risk found,0,0,,0.00000
+2026-12-05 18:12,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,LINKUSDT,86.63,86.63,approve,z -1.83; no event risk,0,0,,0.00000
+2026-12-05 18:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 18:12,TRXUSDT,195.14,195.14,approve,z -1.89; no delisting/maintenance found,0,0,,0.00000
+2026-12-05 18:12,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000

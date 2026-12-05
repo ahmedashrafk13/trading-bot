@@ -1,9 +1,10 @@
 {
-  "run_id": "2026-12-05 13:24",
+  "run_id": "2026-12-05 18:12",
   "decisions": [
-    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED flag is a false positive (0G token migration on BNB Chain, 27h old, not BNBUSDT perp maintenance); crowd short-heavy z -1.82"},
-    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd extremely short (z -4.75), no event risk found"},
-    {"symbol": "TRXUSDT", "action": "approve", "reason": "crowd short-heavy, no event risk found"}
+    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd very short (z -3.9), no event risk; weekend, no macro print in hold"},
+    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy (z -3.0), no coin-specific risk found"},
+    {"symbol": "LINKUSDT", "action": "approve", "reason": "z -1.83, no event risk"},
+    {"symbol": "TRXUSDT", "action": "approve", "reason": "z -1.89, no delisting/maintenance found"}
   ],
   "claude_trades": [],
   "keep": []
