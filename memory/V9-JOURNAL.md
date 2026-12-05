@@ -869,3 +869,9 @@
 - Decision: approve unchanged. 0 RED, 3 AMBER = NFP/AHE/unemployment 13:30 UTC, after the 12:00 re-decide so outside this hold; coindesk feed down (9/10), binance_delist ok. No own trades, nothing kept. Late run traded straight to plan, no catch-up.
 - Fills: 2 groups, 1 maker (BNB close) / 1 taker (DOT open short 149.4) = 50% maker. BTC/LINK already at target. No BLOCKED, no STOP PROBLEM; all 3 positions carry SL.
 - P&L since v9 start: +$38.92 (+19.5% of budget); lifetime maker share 78%.
+
+## 2026-12-05 13:24 UTC (12:00 bar, ~1.3h LATE)
+- Strategy: long BNB $62 (z -1.82), XRP $64 (z -4.75), DOGE $52 (-2.21), AVAX $52 (-1.64), LINK $58 (-2.32), LTC $54 (-1.54), TRX $138 (-2.08); BTC short (z 0.6) and DOT short (0.23) -> flat. Market -8..-19% 24h (BTC ~$42K).
+- Decision: approve unchanged. 1 RED (BNB) = false positive (Bybit 0G token migration on BNB Chain, 27h old, not BNBUSDT maintenance); 0 AMBER. Sources down: binance_delist, coindesk (8/10); WebSearch found no hack/delisting/exchange event behind the sell-off, all majors. No own trades, nothing kept; late run traded straight to plan.
+- Fills: 8 groups, 6 maker (BTC + DOT closes, BNB/XRP/DOGE/AVAX opens) / 2 taker (LINK, LTC) = 75% maker. TRX BLOCKED by margin_cap ($118.95 > $100) - rail working. No STOP PROBLEM; all 6 longs carry SL.
+- P&L since v9 start: +$66.94 (+33.5% of budget); lifetime maker share 78%.

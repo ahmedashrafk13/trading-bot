@@ -2255,3 +2255,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-04 09:34,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-04 09:34,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-04 09:34,DOTUSDT,-89.81,-89.81,approve,crowd long-heavy z+2.10; no RED flags,149.4,0.6009,0.0,0.05431
+2026-12-05 13:24,BTCUSDT,0.00,0.00,approve,,0.002,41932.6,1.0,0.01845
+2026-12-05 13:24,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 13:24,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 13:24,BNBUSDT,61.98,61.98,approve,RED flag is a false positive (0G token migration on BNB Chain; 27h old; not BNBUSDT perp maintenance); crowd short-heavy z -1.82,0.15,414.29,1.0,0.01367
+2026-12-05 13:24,XRPUSDT,63.62,63.62,approve,crowd extremely short (z -4.75); no event risk found,89.2,0.7115,1.0,0.01396
+2026-12-05 13:24,DOGEUSDT,51.96,51.96,approve,,1217,0.04292,1.0,0.01149
+2026-12-05 13:24,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-05 13:24,AVAXUSDT,52.44,52.44,approve,,10.1,5.139,1.0,0.01142
+2026-12-05 13:24,LINKUSDT,57.78,57.78,approve,,8.2,7.045,0.0,0.03495
+2026-12-05 13:24,LTCUSDT,54.22,54.22,approve,,1.7,31.87,0.0,0.03278
+2026-12-05 13:24,TRXUSDT,138.00,138.00,approve,crowd short-heavy; no event risk found,0,0,,0.00000
+2026-12-05 13:24,DOTUSDT,0.00,0.00,approve,,149.4,0.4783,1.0,0.01572

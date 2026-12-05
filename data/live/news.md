@@ -1,16 +1,15 @@
-# v9 news check - 2026-12-04 09:35 UTC
+# v9 news check - 2026-12-05 13:24 UTC
 
-Coins: BTCUSDT, BNBUSDT, LINKUSDT, DOTUSDT | hold window 8h | sources ok: 9/10
-SOURCES DOWN (check by WebSearch): coindesk (HTTPError)
+Coins: BTCUSDT, BNBUSDT, XRPUSDT, DOGEUSDT, AVAXUSDT, LINKUSDT, LTCUSDT, TRXUSDT, DOTUSDT | hold window 8h | sources ok: 8/10
+SOURCES DOWN (check by WebSearch): binance_delist (URLError), coindesk (HTTPError)
 
-Summary: 0 RED, 3 AMBER
-- AMBER *         [macro calendar] USD Average Hourly Earnings m/m Fri 13:30 UTC (+3.9h), forecast 0.3%
-- AMBER *         [macro calendar] USD Non-Farm Employment Change Fri 13:30 UTC (+3.9h), forecast 92K
-- AMBER *         [macro calendar] USD Unemployment Rate Fri 13:30 UTC (+3.9h), forecast 4.1%
-- INFO  BTCUSDT   [cointelegraph] Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (-1.7h) <https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
-- INFO  BTCUSDT   [cointelegraph] Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ (-4.7h) <https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
-- INFO  BTCUSDT   [cointelegraph] Trump Media reveals Bitcoin loan terms as sell-off pressures collateral (-15.5h) <https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
-- INFO  BTCUSDT   [cointelegraph] Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels (-16.7h) <https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
+Summary: 1 RED, 0 AMBER
+- RED   BNBUSDT   [bybit maintenance_updates] Bybit Will Support the 0G (0G) Token Migration on BNB Chain (-27.4h) <https://announcements.bybit.com/en-US/article/bybit-will-support-the-0g-0g-token-migration-on-bnb-chain--art2810dd5bcc7b/>
+- INFO  BTCUSDT   [cointelegraph] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (-5.6h) <https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
+- INFO  BTCUSDT   [cointelegraph] Why Metaplanet might sell Bitcoin to buy back its stock (-14.6h) <https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
+- INFO  BTCUSDT   [cointelegraph] Bitcoin exchange inflows reach highest level since FTX collapse (-17.2h) <https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
+- INFO  BTCUSDT   [cointelegraph] Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes (-20.4h) <https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound>
+- INFO  XRPUSDT   [theblock] Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security (-23.4h) <https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165>
 
 RED = strong case to skip/cut; AMBER = consider resize < 1; INFO = context only.
 Flags never justify a bigger or flipped trade. Prefix the reason with NEWS: when a flag drove it.
