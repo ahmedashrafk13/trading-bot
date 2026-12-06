@@ -368,3 +368,30 @@ the 09-27 06:00 close)
 - Ops (dev task, not a scheduled-run edit): `binance_delist` source in `scripts/news_check.py` failing again (URLError) - check the URL / endpoint.
 - P5 (tooling, open): score stale-hold hours and missed bars in `scorecard` so the live-vs-paper gap is attributed in $.
 - P1, P2, P4 (open, unchanged).
+
+## 2026-12-06 — week 11 (v9 live since 2026-09-24 15:54 UTC, ~72.9d; review ran ~18:00 UTC, ~9.4h LATE)
+
+**Measure**
+- P&L since v9 start: **+$98.25 (+49.1% of budget)**; this week **+$72.39** (from +$25.86 at 11-29). From peak: $0.00 (new high; includes ~+$26 uPnL).
+- Open (all with SL): TRX long $200 (uPnL +4.63), LINK long $89 (+5.02), XRP long $98 (+6.73), DOGE long $84 (+9.75) = $471 gross (2.36x budget), opened 12-05 13:24/18:12 and held stale since 12-05 18:12 (no run since).
+- Scorecard: 188 runs / 2292 decisions (+16 runs). Strategy alone **+$72.37** gross (was +$67.91; week **+$4.46**), with Claude +$71.30, **value-add -$1.07** (87 changed, 38 helped) - unchanged since 10-19; all `approve*0.96` margin scaling, 0 discretionary, 0 NEWS:.
+- Maker-fill share **78% over 407 groups** (assumed 70%); single runs dipped to 40% (12-03 15:18) and 50% (12-04 09:34) in the sell-off.
+- Paper (frozen, vol 0.80, 2.4x): 30d **+97.6%** (DD -7.7%), 60d **+54.9%** (DD -27.0%), 90d **+60.5%** (DD -27.4%).
+- Live vs paper: live +49.1% over ~73d vs paper 60d +54.9% / 90d +60.5% → gap **~6-11 pts** (was ~26). The gap did not close through better execution: live +$72.39 this week vs scored strategy-alone +$4.46 - the ~$68 surplus is **unscored stale-hold P&L** (BTC/DOT shorts + LINK long held ~27h from 12-04 09:34 to 12-05 13:24 through the BTC drop to ~$42K: +$28; the 4 longs held since 12-05 18:12 into 12-06: ~+$20 more). Same mechanism lost ~-$20 on 11-05. Luck, not edge.
+- Market: BTC sell-off 12-03..12-05 (quantum-security headlines + liquidations, 28-month low); strategy faded crowd longs into the drop, then crowd shorts (XRP z -4.75) into the bounce.
+
+**Judge**
+- 90d paper +60.5% > -25% → inside (far above) tested range, **no EDGE ALERT**. Paper 30d +97.6% is a hot streak above the tested range's upper side; it does not change the -40..-50% DD expectation.
+- Loss guard: not triggered (+49.1%).
+- Maker share 78% ≥ 40% → fee assumption holds.
+- Live vs paper: no longer "far below" (gap ~6-11 pts), but only because stale holds happened to pay. Not overrides (-$1.07, margin scaling) and not fills (78%).
+- Value-add negative over 188 runs, entirely margin-scaling noise (P4) → no "override less" lesson; no overrides exist.
+- NEWS-driven line: 0 overrides, $0. RED flag on BNB (12-05 13:24 and 18:12) was a false positive (0G token migration on BNB Chain, not BNBUSDT) - correctly approved. Feeds: binance_delist and coindesk down on several runs (8-9/10 sources).
+- **OPS (worse):** 15 of 29 bars traded (11-29 12:00 → 12-06 12:00), vs 18/28 last week. Missed: 11-30 00/06, 12-01 06, 12-02 00/06, 12-03 00, 12-04 00/12/18, 12-05 00/06, 12-06 00/06/12. Late (≥45m): 11-30 12 (4h), 12-01 12 (3.3h), 12-01 18, 12-02 12, 12-03 06 (3.3h), 12-03 12 (3.3h), 12-04 06 (3.5h), 12-05 12 (1.3h). Two gaps of 24h+ with 2.4x gross on. This review itself ran ~9.4h late.
+
+**Proposals (owner decides; none enacted)**
+- Strategy: **no change proposed** - paper far above the tested range; no lab evidence for a change.
+- Ops (owner, URGENT, repeated 6 weeks): fix the scheduler / PC uptime. Missed bars now mean 24h+ unmanaged holds at ~2.4x gross (stops are the only protection). This week they paid; on 11-05 they cost ~-$20. Options: keep the PC awake 24/7, or move the 6h routine to an always-on host / cloud schedule.
+- Ops (dev task, not a scheduled-run edit): `scripts/news_check.py` - (a) BNB RED false positive: "BNB Chain" token news should not match BNBUSDT event risk; (b) binance_delist and coindesk sources keep failing.
+- P5 (tooling, open, more pressing): score stale-hold hours and missed bars in `scorecard`. Test: this week's stale-hold line should show ~+$28 for 12-04 09:34→12-05 13:24 and the 11-05 line ~-$20.
+- P1, P2, P4 (open, unchanged).
