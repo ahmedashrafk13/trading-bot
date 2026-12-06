@@ -1,11 +1,11 @@
 {
-  "run_id": "2026-12-06 18:06",
+  "run_id": "2026-12-06 18:13",
   "decisions": [
-    {"symbol": "SOLUSDT", "action": "approve", "reason": "crowd short-heavy (z -2.76); RED is a false positive (ZETA token migration onto Solana chain, 56h old, not SOLUSDT maintenance)"},
-    {"symbol": "XRPUSDT", "action": "approve", "reason": "z -2.24, no event risk found"},
-    {"symbol": "DOGEUSDT", "action": "approve", "reason": "z -2.97, no event risk found"},
-    {"symbol": "LINKUSDT", "action": "approve", "reason": "z -1.75, no event risk found"},
-    {"symbol": "LTCUSDT", "action": "approve", "reason": "z -1.68, no delisting/hack found; Sunday, no macro print in hold"}
+    {"symbol": "SOLUSDT", "action": "approve", "reason": "crowd short-heavy z-2.76; news RED is ZETA token migration to Solana, not SOLUSDT event risk (false positive)"},
+    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd short-heavy z-2.24, no event risk found"},
+    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-2.97, no event risk found"},
+    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-1.75, no event risk found"},
+    {"symbol": "LTCUSDT", "action": "approve", "reason": "crowd short-heavy z-1.68, no event risk found"}
   ],
   "claude_trades": [],
   "keep": []

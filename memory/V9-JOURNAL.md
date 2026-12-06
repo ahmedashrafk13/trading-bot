@@ -887,3 +887,9 @@
 - Decision: approve unchanged. Task fired 17:58 on the stale 12:00 signal; waited for the 18:00 bar and published ratios (18:06) before trading. 1 RED (SOL) = false positive (Bybit ZETA token migration onto Solana chain, 56h old, not SOLUSDT maintenance); 0 AMBER. Sources down: binance_delist, coindesk (8/10); WebSearch: no delisting/hack for held coins, Sunday, no macro print in hold. No own trades, nothing kept.
 - Fills: 4 groups, 2 maker (TRX close, DOGE trim) / 2 taker (SOL, LTC opens) = 50% maker. No BLOCKED, no STOP PROBLEM; all 5 longs carry SL.
 - P&L since v9 start: +$99.08 (+49.5% of budget, at peak); lifetime maker share 78% over 411 groups.
+
+## 2026-12-06 18:13 UTC (18:00 bar, second firing - scheduled run after the 18:06 one)
+- Strategy: same 5 longs (SOL/XRP/DOGE/LINK/LTC, $76-94 each); book already within tolerance of targets.
+- Decision: approve unchanged; SOL RED again the ZETA->Solana migration false positive; binance_delist/coindesk down (8/10), majors only, covered by the 18:06 WebSearch.
+- Fills: none (0 close / 0 open orders). No BLOCKED, no STOP PROBLEM; all 5 longs carry SL.
+- P&L since v9 start: +$98.89 (+49.4% of budget, $-0.55 from peak).

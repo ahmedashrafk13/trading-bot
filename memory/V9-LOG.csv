@@ -2303,3 +2303,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-06 18:06,LTCUSDT,78.46,78.46,approve,z -1.68; no delisting/hack found; Sunday; no macro print in hold,2.3,33.98,0.0,0.04728
 2026-12-06 18:06,TRXUSDT,0.00,0.00,approve,,759,0.2639,1.0,0.04407
 2026-12-06 18:06,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,SOLUSDT,78.68,78.68,approve,crowd short-heavy z-2.76; news RED is ZETA token migration to Solana; not SOLUSDT event risk (false positive),0,0,,0.00000
+2026-12-06 18:13,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,XRPUSDT,93.93,93.93,approve,crowd short-heavy z-2.24; no event risk found,0,0,,0.00000
+2026-12-06 18:13,DOGEUSDT,76.32,76.32,approve,crowd short-heavy z-2.97; no event risk found,0,0,,0.00000
+2026-12-06 18:13,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,LINKUSDT,85.73,85.73,approve,crowd short-heavy z-1.75; no event risk found,0,0,,0.00000
+2026-12-06 18:13,LTCUSDT,78.46,78.46,approve,crowd short-heavy z-1.68; no event risk found,0,0,,0.00000
+2026-12-06 18:13,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:13,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
