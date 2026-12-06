@@ -881,3 +881,9 @@
 - Decision: approve unchanged. 1 RED (BNB) = same false positive (0G token migration on BNB Chain, 32h old); 0 AMBER. Sources down: binance_delist, coindesk (8/10); WebSearch: no delisting/hack for held coins; Saturday, no macro print in hold (FOMC 12-09 outside). No own trades, nothing kept.
 - Fills: 7 groups (BNB/AVAX/LTC closes, XRP/DOGE/LINK/TRX opens), 6 maker / 1 taker (LTC close) = ~86% maker. No BLOCKED (TRX filled in full this time), no STOP PROBLEM; all 4 longs carry SL.
 - P&L since v9 start: +$77.90 (+39.0% of budget); lifetime maker share 78% over 407 groups.
+
+## 2026-12-06 18:06 UTC (18:00 bar, on time; 00:00/06:00/12:00 bars missed)
+- Strategy: long SOL $79 (z -2.76), XRP $94 (-2.24), DOGE $76 (-2.97), LINK $86 (-1.75), LTC $78 (-1.68); TRX (z -1.00) -> close. Market +2..+10% 24h.
+- Decision: approve unchanged. Task fired 17:58 on the stale 12:00 signal; waited for the 18:00 bar and published ratios (18:06) before trading. 1 RED (SOL) = false positive (Bybit ZETA token migration onto Solana chain, 56h old, not SOLUSDT maintenance); 0 AMBER. Sources down: binance_delist, coindesk (8/10); WebSearch: no delisting/hack for held coins, Sunday, no macro print in hold. No own trades, nothing kept.
+- Fills: 4 groups, 2 maker (TRX close, DOGE trim) / 2 taker (SOL, LTC opens) = 50% maker. No BLOCKED, no STOP PROBLEM; all 5 longs carry SL.
+- P&L since v9 start: +$99.08 (+49.5% of budget, at peak); lifetime maker share 78% over 411 groups.

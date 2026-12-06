@@ -2291,3 +2291,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-05 18:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-05 18:12,TRXUSDT,195.14,195.14,approve,z -1.89; no delisting/maintenance found,0,0,,0.00000
 2026-12-05 18:12,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:06,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:06,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:06,SOLUSDT,78.68,78.68,approve,crowd short-heavy (z -2.76); RED is a false positive (ZETA token migration onto Solana chain; 56h old; not SOLUSDT maintenance),1.2,61.75,0.0,0.04483
+2026-12-06 18:06,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:06,XRPUSDT,93.93,93.93,approve,z -2.24; no event risk found,0,0,,0.00000
+2026-12-06 18:06,DOGEUSDT,76.32,76.32,approve,z -2.97; no event risk found,176,0.04935,1.0,0.00191
+2026-12-06 18:06,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:06,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-06 18:06,LINKUSDT,85.73,85.73,approve,z -1.75; no event risk found,0,0,,0.00000
+2026-12-06 18:06,LTCUSDT,78.46,78.46,approve,z -1.68; no delisting/hack found; Sunday; no macro print in hold,2.3,33.98,0.0,0.04728
+2026-12-06 18:06,TRXUSDT,0.00,0.00,approve,,759,0.2639,1.0,0.04407
+2026-12-06 18:06,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
