@@ -899,3 +899,9 @@
 - Decision: approve unchanged; BNB RED = BSC v1.8.2 chain upgrade (deposits/withdrawals), not BNBUSDT contract risk (12-05 false-positive class); ETH BN254 crypto headlines INFO only; binance_delist/coindesk down (8/10), majors only. Late run -> traded straight to current plan, no catch-up.
 - Fills: 9 groups, 7 maker (78%) - 5 reductions + BNB maker, BTC/ETH taker. BTC $47 (0.001 lot step), ETH $44. No BLOCKED, no STOP PROBLEM; all 8 longs carry SL. Note: execute was accidentally re-run once - 0 orders, its 12 duplicate zero-fill log rows removed from V9-LOG.csv.
 - P&L since v9 start: +$101.23 (+50.6% of budget).
+
+### 2026-12-07 18:13 UTC (bar 18:00)
+- Strategy: unchanged 8-long book (BTC, ETH, SOL, BNB, XRP, DOGE, LINK, LTC; z -1.74..-2.92), all already held from 12:56.
+- Decided: approve all. news_check RED on BNB = Bybit BSC v1.8.2 network upgrade (wallet maintenance, not BNBUSDT perp) - false positive like 12-05. coindesk feed down; rest INFO (BTC <$50K, quantum-fear selloff headlines).
+- Fills: none - all gaps inside rebalance band / lot step (BTC 0.001 step). 0 BLOCKED, 0 STOP PROBLEM; all 8 positions carry stops. Maker share 78% / 419 groups.
+- P&L since v9 start +$102.61 (+51.3% of budget), at peak.

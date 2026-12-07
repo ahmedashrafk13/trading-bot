@@ -2327,3 +2327,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-07 12:56,LTCUSDT,57.52,57.52,approve,,0.7,34.73,1.0,0.00535
 2026-12-07 12:56,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-07 12:56,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 18:13,BTCUSDT,63.40,63.40,approve,,0,0,,0.00000
+2026-12-07 18:13,ETHUSDT,57.60,57.60,approve,,0,0,,0.00000
+2026-12-07 18:13,SOLUSDT,56.68,56.68,approve,,0,0,,0.00000
+2026-12-07 18:13,BNBUSDT,62.17,62.17,approve,RED flag is Bybit BSC network upgrade (deposit/withdraw wallet maintenance); not BNBUSDT perp event risk - same false-positive pattern as 12-05,0,0,,0.00000
+2026-12-07 18:13,XRPUSDT,66.62,66.62,approve,,0,0,,0.00000
+2026-12-07 18:13,DOGEUSDT,53.60,53.60,approve,,0,0,,0.00000
+2026-12-07 18:13,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 18:13,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 18:13,LINKUSDT,62.41,62.41,approve,,0,0,,0.00000
+2026-12-07 18:13,LTCUSDT,57.52,57.52,approve,,0,0,,0.00000
+2026-12-07 18:13,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 18:13,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
