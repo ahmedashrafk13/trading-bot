@@ -893,3 +893,9 @@
 - Decision: approve unchanged; SOL RED again the ZETA->Solana migration false positive; binance_delist/coindesk down (8/10), majors only, covered by the 18:06 WebSearch.
 - Fills: none (0 close / 0 open orders). No BLOCKED, no STOP PROBLEM; all 5 longs carry SL.
 - P&L since v9 start: +$98.89 (+49.4% of budget, $-0.55 from peak).
+
+## 2026-12-07 12:56 UTC (12:00 bar, ~56 min late; 12-07 00:00 and 06:00 bars MISSED - no runs since 12-06 18:13)
+- Strategy: 8 longs (crowd short-heavy across the board, z -1.54..-3.09): BTC 63, ETH 58, SOL 57, BNB 62, XRP 67, DOGE 54, LINK 62, LTC 58; trimmed the 5 held longs, added BTC/ETH/BNB.
+- Decision: approve unchanged; BNB RED = BSC v1.8.2 chain upgrade (deposits/withdrawals), not BNBUSDT contract risk (12-05 false-positive class); ETH BN254 crypto headlines INFO only; binance_delist/coindesk down (8/10), majors only. Late run -> traded straight to current plan, no catch-up.
+- Fills: 9 groups, 7 maker (78%) - 5 reductions + BNB maker, BTC/ETH taker. BTC $47 (0.001 lot step), ETH $44. No BLOCKED, no STOP PROBLEM; all 8 longs carry SL. Note: execute was accidentally re-run once - 0 orders, its 12 duplicate zero-fill log rows removed from V9-LOG.csv.
+- P&L since v9 start: +$101.23 (+50.6% of budget).

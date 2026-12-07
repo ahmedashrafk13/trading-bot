@@ -1,11 +1,7 @@
 {
-  "run_id": "2026-12-06 18:13",
+  "run_id": "2026-12-07 12:56",
   "decisions": [
-    {"symbol": "SOLUSDT", "action": "approve", "reason": "crowd short-heavy z-2.76; news RED is ZETA token migration to Solana, not SOLUSDT event risk (false positive)"},
-    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd short-heavy z-2.24, no event risk found"},
-    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-2.97, no event risk found"},
-    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-1.75, no event risk found"},
-    {"symbol": "LTCUSDT", "action": "approve", "reason": "crowd short-heavy z-1.68, no event risk found"}
+    {"symbol": "BNBUSDT", "action": "approve", "reason": "news_check RED is a BSC chain v1.8.2 network upgrade (deposits/withdrawals), not BNBUSDT perp risk - same false-positive class as 12-05"}
   ],
   "claude_trades": [],
   "keep": []

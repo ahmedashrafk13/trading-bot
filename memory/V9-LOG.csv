@@ -2315,3 +2315,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-06 18:13,LTCUSDT,78.46,78.46,approve,crowd short-heavy z-1.68; no event risk found,0,0,,0.00000
 2026-12-06 18:13,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-06 18:13,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 12:56,BTCUSDT,63.40,63.40,approve,,0.001,46911.3,0.0,0.02838
+2026-12-07 12:56,ETHUSDT,57.60,57.60,approve,,0.03,1467.82,0.0,0.02664
+2026-12-07 12:56,SOLUSDT,56.68,56.68,approve,,0.3,61.51,1.0,0.00406
+2026-12-07 12:56,BNBUSDT,62.17,62.17,approve,news_check RED is a BSC chain v1.8.2 network upgrade (deposits/withdrawals); not BNBUSDT perp risk - same false-positive class as 12-05,0.13,449.5,1.0,0.01286
+2026-12-07 12:56,XRPUSDT,66.62,66.62,approve,,42.5,0.7875,1.0,0.00736
+2026-12-07 12:56,DOGEUSDT,53.60,53.60,approve,,459,0.04919,1.0,0.00497
+2026-12-07 12:56,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 12:56,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 12:56,LINKUSDT,62.41,62.41,approve,,3.5,7.458,1.0,0.00574
+2026-12-07 12:56,LTCUSDT,57.52,57.52,approve,,0.7,34.73,1.0,0.00535
+2026-12-07 12:56,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-07 12:56,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
