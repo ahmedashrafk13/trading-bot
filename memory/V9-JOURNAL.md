@@ -905,3 +905,9 @@
 - Decided: approve all. news_check RED on BNB = Bybit BSC v1.8.2 network upgrade (wallet maintenance, not BNBUSDT perp) - false positive like 12-05. coindesk feed down; rest INFO (BTC <$50K, quantum-fear selloff headlines).
 - Fills: none - all gaps inside rebalance band / lot step (BTC 0.001 step). 0 BLOCKED, 0 STOP PROBLEM; all 8 positions carry stops. Maker share 78% / 419 groups.
 - P&L since v9 start +$102.61 (+51.3% of budget), at peak.
+
+### 2026-12-08 16:49 UTC (12:00 bar, ~4h40m late; 12-08 00:00 and 06:00 bars MISSED - no runs since 12-07 18:13)
+- Strategy: same 8-long book (BTC 63, ETH 58, SOL 56, BNB 62, XRP 67, DOGE 54, LINK 62, LTC 58; z -1.70..-2.96), all already held.
+- Decided: approve all. BNB RED = Bybit BSC v1.8.2 network-upgrade notice (-32h, wallet side) - same false-positive class as 12-05/07. FOMC Wed 19:00 UTC is +26h, outside the hold. decrypt/coindesk down (8/10), majors only. Late run -> straight to plan, no catch-up.
+- Fills: 1 group, ETH +0.01 maker (100%). 0 BLOCKED, 0 STOP PROBLEM; all 8 longs carry SL. Maker share 78% / 420 groups.
+- P&L since v9 start +$92.51 (+46.3% of budget), ~$10 off the 12-07 peak.

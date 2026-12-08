@@ -1,7 +1,7 @@
 {
-  "run_id": "2026-12-07 18:13",
+  "run_id": "2026-12-08 16:49",
   "decisions": [
-    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED flag is Bybit BSC network upgrade (deposit/withdraw wallet maintenance), not BNBUSDT perp event risk - same false-positive pattern as 12-05"}
+    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED is a BSC network-upgrade wallet notice from 32h ago, not BNBUSDT contract risk (same false-positive class as 12-05)"}
   ],
   "claude_trades": [],
   "keep": []
