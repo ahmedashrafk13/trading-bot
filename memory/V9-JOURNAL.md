@@ -911,3 +911,10 @@
 - Decided: approve all. BNB RED = Bybit BSC v1.8.2 network-upgrade notice (-32h, wallet side) - same false-positive class as 12-05/07. FOMC Wed 19:00 UTC is +26h, outside the hold. decrypt/coindesk down (8/10), majors only. Late run -> straight to plan, no catch-up.
 - Fills: 1 group, ETH +0.01 maker (100%). 0 BLOCKED, 0 STOP PROBLEM; all 8 longs carry SL. Maker share 78% / 420 groups.
 - P&L since v9 start +$92.51 (+46.3% of budget), ~$10 off the 12-07 peak.
+
+## 2026-12-08 18:12 UTC (run 2026-12-08 18:12, on time)
+- Strategy: 6 longs (crowd short-heavy, z -1.66..-3.09): SOL $70, BNB $78, XRP $83, DOGE $67, LINK $78, LTC $72; BTC/ETH (|z|<1.5) to flat.
+- Decided: approve all. BNB RED = Bybit BSC v1.8.2 network-upgrade notice (-33.6h, wallet side), same false positive as 12-05/07. FOMC Wed 19:00 UTC is +24.8h, outside the hold. decrypt/coindesk down (8/10), majors only.
+- Fills: 8 groups (BTC/ETH closed, 6 long top-ups), 100% maker. 0 BLOCKED, 0 STOP PROBLEM; all 6 longs carry SL. Maker share 79% / 428 groups.
+- Ops note: execute was accidentally re-run once for the same plan; it traded nothing (0 qty) but logged 12 duplicate rows, which were deleted from V9-LOG.csv so the bar is scored once.
+- P&L since v9 start +$102.15 (+51.1% of budget), ~at peak.

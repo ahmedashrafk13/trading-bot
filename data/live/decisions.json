@@ -1,8 +1,3 @@
-{
-  "run_id": "2026-12-08 16:49",
-  "decisions": [
-    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED is a BSC network-upgrade wallet notice from 32h ago, not BNBUSDT contract risk (same false-positive class as 12-05)"}
-  ],
-  "claude_trades": [],
-  "keep": []
-}
+{"run_id": "2026-12-08 18:12", "decisions": [
+ {"symbol": "BNBUSDT", "action": "approve", "reason": "RED flag is a BSC chain-upgrade wallet notice from 33.6h ago, not BNBUSDT perp risk (same false positive as 12-05)"}
+], "claude_trades": [], "keep": []}
