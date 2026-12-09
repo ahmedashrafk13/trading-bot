@@ -1,3 +1,9 @@
-{"run_id": "2026-12-08 18:12", "decisions": [
- {"symbol": "BNBUSDT", "action": "approve", "reason": "RED flag is a BSC chain-upgrade wallet notice from 33.6h ago, not BNBUSDT perp risk (same false positive as 12-05)"}
-], "claude_trades": [], "keep": []}
+{
+  "run_id": "2026-12-09 00:40",
+  "decisions": [
+    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED flag is a BSC chain network upgrade (wallet maintenance), not BNBUSDT perp risk - same false-positive class as 12-05"},
+    {"symbol": "BTCUSDT", "action": "approve", "reason": "AMBER is a Bitkey shipping-partner data breach, no price relevance; FOMC +18h is outside the hold"}
+  ],
+  "claude_trades": [],
+  "keep": []
+}

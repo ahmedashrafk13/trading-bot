@@ -918,3 +918,9 @@
 - Fills: 8 groups (BTC/ETH closed, 6 long top-ups), 100% maker. 0 BLOCKED, 0 STOP PROBLEM; all 6 longs carry SL. Maker share 79% / 428 groups.
 - Ops note: execute was accidentally re-run once for the same plan; it traded nothing (0 qty) but logged 12 duplicate rows, which were deleted from V9-LOG.csv so the bar is scored once.
 - P&L since v9 start +$102.15 (+51.1% of budget), ~at peak.
+
+## 2026-12-09 00:40 UTC (run 2026-12-09 00:40, ~33 min late)
+- Strategy: 7 longs (crowd short-heavy, z -1.61..-3.02): BTC $72, SOL $64, BNB $71, XRP $76, DOGE $61, LINK $71, LTC $65; ETH (z -1.31) stays flat.
+- Decided: approve all. BNB RED = same Bybit BSC v1.8.2 network-upgrade notice (wallet side, false positive). BTC AMBER = Bitkey shipping-partner data breach, no price relevance. FOMC Wed 19:00 UTC is +18h, outside the hold. binance_delist/coindesk down (8/10), majors only.
+- Fills: 7 groups (BTC opened 0.001 - lot step rounds $72 to $48; 6 trims toward target), 3/7 maker (43%; DOGE/LINK/LTC/BTC fell back to market). 0 BLOCKED, 0 STOP PROBLEM; all 7 longs carry SL. Maker share 78% / 435 groups.
+- P&L since v9 start +$97.60 (+48.8% of budget), ~$6 off peak.
