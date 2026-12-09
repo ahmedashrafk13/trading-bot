@@ -2375,3 +2375,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-09 00:40,LTCUSDT,65.41,65.41,approve,,0.2,35.02,0.0,0.00424
 2026-12-09 00:40,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-09 00:40,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 06:12,BTCUSDT,72.32,72.32,approve,AMBER Bitkey shipping-partner data breach; no price relevance; FOMC +12.8h outside hold,0,0,,0.00000
+2026-12-09 06:12,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 06:12,SOLUSDT,63.89,63.89,approve,,0,0,,0.00000
+2026-12-09 06:12,BNBUSDT,70.70,70.70,approve,RED is Bybit BSC v1.8.2 network-upgrade wallet notice (-45h); not BNBUSDT contract risk; false positive per lessons,0,0,,0.00000
+2026-12-09 06:12,XRPUSDT,75.76,75.76,approve,,0,0,,0.00000
+2026-12-09 06:12,DOGEUSDT,60.95,60.95,approve,,0,0,,0.00000
+2026-12-09 06:12,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 06:12,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 06:12,LINKUSDT,70.97,70.97,approve,,0,0,,0.00000
+2026-12-09 06:12,LTCUSDT,65.41,65.41,approve,,0,0,,0.00000
+2026-12-09 06:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 06:12,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000

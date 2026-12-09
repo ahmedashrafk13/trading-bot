@@ -1,9 +1,8 @@
 {
-  "run_id": "2026-12-09 00:40",
+  "run_id": "2026-12-09 06:12",
   "decisions": [
-    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED flag is a BSC chain network upgrade (wallet maintenance), not BNBUSDT perp risk - same false-positive class as 12-05"},
-    {"symbol": "BTCUSDT", "action": "approve", "reason": "AMBER is a Bitkey shipping-partner data breach, no price relevance; FOMC +18h is outside the hold"}
+    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED is Bybit BSC v1.8.2 network-upgrade wallet notice (-45h), not BNBUSDT contract risk; false positive per lessons"},
+    {"symbol": "BTCUSDT", "action": "approve", "reason": "AMBER Bitkey shipping-partner data breach, no price relevance; FOMC +12.8h outside hold"}
   ],
-  "claude_trades": [],
-  "keep": []
+  "claude_trades": []
 }

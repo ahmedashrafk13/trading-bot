@@ -924,3 +924,9 @@
 - Decided: approve all. BNB RED = same Bybit BSC v1.8.2 network-upgrade notice (wallet side, false positive). BTC AMBER = Bitkey shipping-partner data breach, no price relevance. FOMC Wed 19:00 UTC is +18h, outside the hold. binance_delist/coindesk down (8/10), majors only.
 - Fills: 7 groups (BTC opened 0.001 - lot step rounds $72 to $48; 6 trims toward target), 3/7 maker (43%; DOGE/LINK/LTC/BTC fell back to market). 0 BLOCKED, 0 STOP PROBLEM; all 7 longs carry SL. Maker share 78% / 435 groups.
 - P&L since v9 start +$97.60 (+48.8% of budget), ~$6 off peak.
+
+## 2026-12-09 06:12 UTC (run 2026-12-09 06:12, on time)
+- Strategy: same 7 longs (z -1.56..-2.92): BTC $72, SOL $64, BNB $71, XRP $76, DOGE $61, LINK $71, LTC $65; ETH/ADA/AVAX/TRX/DOT flat.
+- Decided: approve all. BNB RED = same BSC v1.8.2 network-upgrade wallet notice (false positive). BTC AMBER = Bitkey breach, irrelevant. FOMC 19:00 UTC is +12.8h, outside the hold. binance_delist/coindesk down (8/10), majors only.
+- Fills: none needed - every holding already within lot step of target (BTC stays 0.001 = $48 vs $72 target). 0 BLOCKED, 0 STOP PROBLEM; all 7 longs carry SL. Maker share 78% / 435 groups.
+- P&L since v9 start +$94.28 (+47.1% of budget), $9.32 off peak.
