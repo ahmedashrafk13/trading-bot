@@ -936,3 +936,9 @@
 - Decided: approve all. BNB RED = same BSC v1.8.2 network-upgrade notice (false positive; BNB closing anyway). FOMC 19:00 UTC is after the 18:07 re-decision, so outside this hold. binance_delist/coindesk down (8/10), majors only.
 - Fills: 6 groups (BNB closed 0.15; SOL/XRP/DOGE/LINK/LTC topped up; BTC stays 0.001 = $49, lot step), 4/6 maker (LINK/LTC fell back to market). 0 BLOCKED, 0 STOP PROBLEM; all 6 longs carry SL. Maker share 78% / 441.
 - P&L since v9 start +$101.72 (+50.9% of budget), new high.
+
+## 2026-12-09 18:12 UTC (run 2026-12-09 18:12, on time)
+- Strategy: 8 longs (z -1.7..-3.6): BTC $61, ETH $57, SOL $57, BNB $61, XRP $68, DOGE $54, LINK $63, LTC $58 (trim 6 held, add ETH/BNB); ADA/AVAX/TRX/DOT flat.
+- Decided: approve all. FOMC rate decision 19:00 UTC (+0.8h) is now inside the hold - AMBER, treated as a scheduled print (9.5% stops, no evidence overrides help). BNB RED = same BSC v1.8.2 wallet-side notice (false positive). BTC quantum headline irrelevant. coindesk down (9/10), majors only.
+- Fills: 7 groups (5 trims, ETH+BNB opened; BTC stays 0.001 = $51, lot step), 6/7 maker (LINK trim to market). 0 BLOCKED, 0 STOP PROBLEM; all 8 longs carry SL. Maker share 78% / 448.
+- P&L since v9 start +$109.87 (+54.9% of budget), new high. Scorecard value-add -$1.07 (gate x0.96 only).
