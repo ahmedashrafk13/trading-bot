@@ -1,8 +1,13 @@
 {
-  "run_id": "2026-12-09 06:12",
+  "run_id": "2026-12-09 12:13",
   "decisions": [
-    {"symbol": "BNBUSDT", "action": "approve", "reason": "RED is Bybit BSC v1.8.2 network-upgrade wallet notice (-45h), not BNBUSDT contract risk; false positive per lessons"},
-    {"symbol": "BTCUSDT", "action": "approve", "reason": "AMBER Bitkey shipping-partner data breach, no price relevance; FOMC +12.8h outside hold"}
+    {"symbol": "BTCUSDT", "action": "approve", "reason": "crowd short-heavy z-2.75; FOMC 19:00 UTC falls after the 18:07 re-decision"},
+    {"symbol": "SOLUSDT", "action": "approve", "reason": "crowd short-heavy z-1.98; no event risk inside hold"},
+    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd short-heavy z-2.06; no event risk inside hold"},
+    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-2.69; no event risk inside hold"},
+    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-1.66; no event risk inside hold"},
+    {"symbol": "LTCUSDT", "action": "approve", "reason": "crowd short-heavy z-1.94; no event risk inside hold"}
   ],
-  "claude_trades": []
+  "claude_trades": [],
+  "keep": []
 }

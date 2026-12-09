@@ -2387,3 +2387,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-09 06:12,LTCUSDT,65.41,65.41,approve,,0,0,,0.00000
 2026-12-09 06:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-09 06:12,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 12:13,BTCUSDT,79.50,79.50,approve,crowd short-heavy z-2.75; FOMC 19:00 UTC falls after the 18:07 re-decision,0,0,,0.00000
+2026-12-09 12:13,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 12:13,SOLUSDT,70.23,70.23,approve,crowd short-heavy z-1.98; no event risk inside hold,0.1,60.99,1.0,0.00134
+2026-12-09 12:13,BNBUSDT,0.00,0.00,approve,,0.15,450.44,1.0,0.01486
+2026-12-09 12:13,XRPUSDT,83.28,83.28,approve,crowd short-heavy z-2.06; no event risk inside hold,8.8,0.7962,1.0,0.00154
+2026-12-09 12:13,DOGEUSDT,67.00,67.00,approve,crowd short-heavy z-2.69; no event risk inside hold,123,0.04872,1.0,0.00132
+2026-12-09 12:13,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 12:13,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 12:13,LINKUSDT,78.01,78.01,approve,crowd short-heavy z-1.66; no event risk inside hold,0.9,7.306,0.0,0.00398
+2026-12-09 12:13,LTCUSDT,71.90,71.90,approve,crowd short-heavy z-1.94; no event risk inside hold,0.2,35.43,0.0,0.00429
+2026-12-09 12:13,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-09 12:13,DOTUSDT,0.00,0.00,approve,,0,0,,0.00000
