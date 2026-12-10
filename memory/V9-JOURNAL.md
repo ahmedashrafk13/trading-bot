@@ -942,3 +942,8 @@
 - Decided: approve all. FOMC rate decision 19:00 UTC (+0.8h) is now inside the hold - AMBER, treated as a scheduled print (9.5% stops, no evidence overrides help). BNB RED = same BSC v1.8.2 wallet-side notice (false positive). BTC quantum headline irrelevant. coindesk down (9/10), majors only.
 - Fills: 7 groups (5 trims, ETH+BNB opened; BTC stays 0.001 = $51, lot step), 6/7 maker (LINK trim to market). 0 BLOCKED, 0 STOP PROBLEM; all 8 longs carry SL. Maker share 78% / 448.
 - P&L since v9 start +$109.87 (+54.9% of budget), new high. Scorecard value-add -$1.07 (gate x0.96 only).
+
+- 2026-12-10 01:10 UTC (run ~1h late): strategy long BTC/ETH/SOL/BNB/XRP/DOGE/LINK (crowd short-heavy, z -1.7..-3.2), LTC to flat.
+  Approved unchanged: BNB RED = past BSC chain upgrade (not BNBUSDT risk), BTC AMBER = quantum research headline; CPI Thu 13:30 outside hold. binance_delist/coindesk feeds down.
+  Filled top-ups + LTC close; SOL/LINK legs went market; no BLOCKED, no STOP PROBLEM; all 7 positions have SL. BTC stuck at 0.001 lot ($50 vs $69). Maker share 78% cumulative.
+  P&L since v9 start $+103.87.
