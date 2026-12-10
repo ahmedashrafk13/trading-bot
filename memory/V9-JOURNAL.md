@@ -953,3 +953,9 @@
 - Decision: approve all. BNB RED = past BSC chain upgrade (-70h), false positive as 12-05; CPI 13:30 UTC is after this hold. decrypt/coindesk down.
 - Fills: LINK closed, LTC opened, both maker (2/2); others already near target. No BLOCKED, no STOP PROBLEM.
 - P&L since v9 start $+102.86.
+
+## 2026-12-10 12:12 UTC
+- Strategy: flat all but DOGE long $67 (z -2.26); close BTC/ETH/SOL/BNB/XRP/LTC longs.
+- Decision: approve. CPI prints 13:30 UTC = AMBER scheduled vol only, no RED; binance_delist/coindesk feeds down.
+- Fills: closes + DOGE top-up via maker limits, 0 blocked, 0 stop problems; DOGE SL 0.0437.
+- P&L since v9 start $+97.95 (+49.0%).
