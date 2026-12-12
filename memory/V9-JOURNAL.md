@@ -989,3 +989,5 @@
 - Decided: approve all (0 RED/AMBER; binance_delist + coindesk feeds down, all majors - no delisting risk).
 - Fills: none needed (0 orders, within tolerance); all 4 positions have stops. Lifetime maker 77%.
 - P&L since v9 start $+93.38 (+46.7%); from peak -$16.4.
+
+- 2026-12-12 12:12 UTC: strategy wanted long XRP $82 / DOGE $67 / ADA $70, short DOT $63 (held from prior bar). news_check 0 RED/0 AMBER (binance_delist, coindesk down). Approved unchanged. No orders needed (book within lot-size of targets); all 4 positions carry SL. P&L since v9 start +$94.09.
