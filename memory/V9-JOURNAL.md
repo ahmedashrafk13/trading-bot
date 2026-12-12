@@ -991,3 +991,9 @@
 - P&L since v9 start $+93.38 (+46.7%); from peak -$16.4.
 
 - 2026-12-12 12:12 UTC: strategy wanted long XRP $82 / DOGE $67 / ADA $70, short DOT $63 (held from prior bar). news_check 0 RED/0 AMBER (binance_delist, coindesk down). Approved unchanged. No orders needed (book within lot-size of targets); all 4 positions carry SL. P&L since v9 start +$94.09.
+
+## 2026-12-12 18:13 UTC
+- Strategy: hold longs XRP +$82 (z -1.87), DOGE +$67 (-1.56), ADA +$70 (-1.71); short DOT -$63 (z +1.68). All already held within lot rounding.
+- Decision: approve all. news_check 0 RED / 0 AMBER (binance_delist, decrypt, coindesk down; majors only, no delisting risk).
+- Fills: none needed (0 orders); all 4 positions carry stopLoss. Maker share 77% cumulative.
+- P&L since v9 start +$93.05 (+46.5%), $-16.83 from peak.
