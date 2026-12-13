@@ -395,3 +395,32 @@ the 09-27 06:00 close)
 - Ops (dev task, not a scheduled-run edit): `scripts/news_check.py` - (a) BNB RED false positive: "BNB Chain" token news should not match BNBUSDT event risk; (b) binance_delist and coindesk sources keep failing.
 - P5 (tooling, open, more pressing): score stale-hold hours and missed bars in `scorecard`. Test: this week's stale-hold line should show ~+$28 for 12-04 09:34→12-05 13:24 and the 11-05 line ~-$20.
 - P1, P2, P4 (open, unchanged).
+
+## 2026-12-13 — week 12 (v9 live since 2026-09-24 15:54 UTC, ~79.7d; review ran ~08:40 UTC, on time)
+
+**Measure**
+- P&L since v9 start: **+$93.88 (+46.9% of budget)**; this week **-$4.37** (from +$98.25 at 12-06). From peak: **-$15.99** (peak ~+$109.87 on 12-09 18:12; low +$89.86 on 12-11 14:56).
+- Open (both with SL): ADA long $71 (uPnL +1.59, SL 0.1107), DOT short $65 (uPnL -1.66, SL 0.5953).
+- Scorecard: 208 runs / 2532 decisions (+20 runs). Strategy alone **+$51.17** gross (was +$72.37; week **-$21.20**), with Claude +$50.10, **value-add -$1.07** (87 changed, 38 helped) - unchanged since 10-19; all `approve*0.96` margin scaling, 0 discretionary, 0 NEWS: (V9-LOG.csv: every row this week `approve`).
+- Maker-fill share **78% over 473 groups** (assumed 70%); single runs 0% (12-12 00:12) and 43% (12-09 00:40).
+- Paper (frozen, vol 0.80, 2.4x): 30d **+79.1%** (DD -10.4%), 60d **+52.6%** (DD -27.0%), 90d **+53.3%** (DD -28.5%).
+- Live vs paper: live +46.9% over ~80d vs paper 60d +52.6% / 90d +53.3% → gap **~6 pts** (was ~6-11).
+- Market: crowd stayed short-heavy all week (up to 8 longs, z down to -3.6) through the FOMC (12-09) / sticky CPI (12-10) sell-off (BTC -6.5% 24h on 12-10); book was mostly long, gave back ~$20 from the 12-09 high, then flattened to 2-4 legs.
+
+**Judge**
+- 90d paper +53.3% > -25% → inside (far above) tested range, **no EDGE ALERT**.
+- Loss guard: not triggered (+46.9%; DD from peak -$16 = -8% of budget).
+- Maker share 78% ≥ 40% → fee assumption holds.
+- Live vs paper: not "far below" (~6 pts). Not overrides (-$1.07, margin scaling) and not fills (78%).
+- Scored vs live do not reconcile this week (scored strategy-alone -$21.20 gross vs live -$4.37 net, though the journal shows the stale windows LOST ~-$15: 12-08 00/06 ~-$10, 12-11 00/06 ~-$8, 12-07 00/06 ~+$2). Likely causes in `cmd_scorecard`: (a) late runs are marked to the FULL bar (close→next close) even when fills came hours later (12-08 16:49 scored from 12:00, 12-11 14:56 from 12:00); (b) two runs in one bar (12-06 18:06 + 18:13) are both scored, doubling that bar. Measurement issue, folded into P5.
+- Value-add negative over 208 runs, entirely margin-scaling noise (P4) → no "override less" lesson; no overrides exist.
+- NEWS-driven line: 0 overrides, $0. RED false positives on ~10 runs (BNB: BSC v1.8.2 wallet-side upgrade 12-07..12-10; SOL: ZETA migration 12-06) - correctly approved each time. Feeds: binance_delist / coindesk (and decrypt at times) down on most runs (7-9/10 sources).
+- **OPS (better, not fixed):** 20 of 27 bars traded (12-06 18:00 → 12-13 06:00), vs 15/29 last week. Missed: 12-07 00/06, 12-08 00/06, 12-11 00/06, 12-13 00 - **all 7 are 00:00/06:00 UTC bars (05:00/11:00 PKT)**. Late (≥30m): 12-07 12 (56m), 12-08 12 (4.7h), 12-09 00 (33m), 12-10 00 (1.2h), 12-11 12 (2.9h), 12-13 06 (2.4h). Stale holds this week cost ~-$15 (8 longs ~23h on 12-07/08). Also 2 accidental `execute` re-runs (12-07, 12-08) wrote duplicate zero-fill rows that had to be removed from V9-LOG.csv.
+
+**Proposals (owner decides; none enacted)**
+- Strategy: **no change proposed** - paper far above the tested range; no lab evidence for a change.
+- Ops (owner, URGENT, repeated 7 weeks): fix the scheduler / PC uptime for the 00:07 and 06:07 UTC runs (05:07/11:07 PKT) - every missed bar this week was one of those. Options: keep the PC awake overnight/morning, or move the 6h routine to an always-on host / cloud schedule.
+- Ops (dev task, not a scheduled-run edit): `scripts/news_check.py` - (a) chain/wallet notices (token migrations, BSC network upgrades) should not raise RED for the BNBUSDT/SOLUSDT perps (~10 false REDs this week); (b) binance_delist and coindesk sources keep failing.
+- P5 (tooling, open, extended): `scorecard` should (a) score stale-hold hours and missed bars, (b) mark late runs from their actual fill time, not the bar close, (c) score a bar once when two runs hit it. Test: week 12 scored strategy-alone should move from -$21.20 toward live -$4.37 net + fees/funding; the 12-08 00/06 stale window should show ~-$10.
+- P6 (tooling, new, small): make `execute` idempotent per bar (skip logging zero-qty rows when the book is already at target for a bar already executed), so accidental re-runs cannot pollute V9-LOG.csv.
+- P1, P2, P4 (open, unchanged).
