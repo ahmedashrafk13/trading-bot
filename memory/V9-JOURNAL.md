@@ -1009,3 +1009,9 @@
 - Decision: approve both. news_check 0 RED / 0 AMBER (coindesk down; majors only, Sunday, no macro print in hold).
 - Fills: none needed - both legs already at target (0 orders, 0 blocked, 0 STOP PROBLEM); ADA and DOT carry SL. Maker share 78% cumulative.
 - P&L since v9 start +$93.66 (+46.8%), ~-$16 from peak.
+
+## 2026-12-13 18:12 UTC (18:00 bar, on time)
+- Strategy: hold long ADA +$70 (z -2.17); close short DOT (z +1.43, below 1.5); other 10 flat.
+- Decision: approve. news_check 0 RED / 0 AMBER (binance_delist + coindesk down; majors only, Sunday, no macro print in hold).
+- Fills: DOT -$64 closed with a reduce-only buy, 1/1 maker; 0 blocked, 0 STOP PROBLEM; ADA carries SL 0.1107. Maker share 78% cumulative.
+- P&L since v9 start +$93.71 (+46.9%), ~-$16 from peak.

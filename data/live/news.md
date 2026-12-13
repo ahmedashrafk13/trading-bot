@@ -1,7 +1,7 @@
-# v9 news check - 2026-12-13 12:15 UTC
+# v9 news check - 2026-12-13 18:13 UTC
 
-Coins: ADAUSDT, DOTUSDT | hold window 8h | sources ok: 9/10
-SOURCES DOWN (check by WebSearch): coindesk (HTTPError)
+Coins: ADAUSDT, DOTUSDT | hold window 8h | sources ok: 8/10
+SOURCES DOWN (check by WebSearch): binance_delist (URLError), coindesk (HTTPError)
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
 
