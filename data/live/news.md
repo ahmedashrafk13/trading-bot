@@ -1,6 +1,6 @@
-# v9 news check - 2026-12-13 08:34 UTC
+# v9 news check - 2026-12-13 12:15 UTC
 
-Coins: XRPUSDT, DOGEUSDT, ADAUSDT, DOTUSDT | hold window 8h | sources ok: 9/10
+Coins: ADAUSDT, DOTUSDT | hold window 8h | sources ok: 9/10
 SOURCES DOWN (check by WebSearch): coindesk (HTTPError)
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
