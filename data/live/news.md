@@ -1,7 +1,7 @@
-# v9 news check - 2026-12-12 18:13 UTC
+# v9 news check - 2026-12-13 08:34 UTC
 
-Coins: XRPUSDT, DOGEUSDT, ADAUSDT, DOTUSDT | hold window 8h | sources ok: 7/10
-SOURCES DOWN (check by WebSearch): binance_delist (URLError), decrypt (TimeoutError), coindesk (HTTPError)
+Coins: XRPUSDT, DOGEUSDT, ADAUSDT, DOTUSDT | hold window 8h | sources ok: 9/10
+SOURCES DOWN (check by WebSearch): coindesk (HTTPError)
 
 Summary: 0 RED, 0 AMBER - nothing found that argues against the strategy's trades.
 

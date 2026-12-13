@@ -997,3 +997,9 @@
 - Decision: approve all. news_check 0 RED / 0 AMBER (binance_delist, decrypt, coindesk down; majors only, no delisting risk).
 - Fills: none needed (0 orders); all 4 positions carry stopLoss. Maker share 77% cumulative.
 - P&L since v9 start +$93.05 (+46.5%), $-16.83 from peak.
+
+## 2026-12-13 08:33 UTC (late run for the 06:00 bar; 00:07 UTC run of 12-13 missed - XRP/DOGE/ADA/DOT held ~14h)
+- Strategy: close XRP (z -1.33) and DOGE (z -1.46) longs; hold long ADA +$70 (z -1.98), short DOT -$63 (z +1.69).
+- Decision: approve all, traded straight to current plan, no catch-up. news_check 0 RED / 0 AMBER (coindesk down; majors only, Sunday, no macro print).
+- Fills: XRP + DOGE reduce sells, 2/2 maker; 0 blocked, 0 STOP PROBLEM; ADA and DOT carry SL. Maker share 78% cumulative.
+- P&L since v9 start +$93.90 (+47.0%), ~-$16 from peak.
