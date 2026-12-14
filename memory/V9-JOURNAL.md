@@ -1027,3 +1027,9 @@
 - Decision: approve all. news_check 0 RED / 1 AMBER (SOL: Hylo $9.9M app exploit, 23h old, not SOL/perp risk); coindesk down; PPI Tue 13:30 outside hold.
 - Fills: XRP close sell maker, SOL buy taker (market fallback) -> 1/2 maker; 0 blocked, 0 STOP PROBLEM; all 3 positions carry SL. Maker share 77% cumulative.
 - P&L since v9 start +$94.20 (+47.1%), ~-$16 from peak.
+
+## 2026-12-14 15:10 UTC (12:00 bar, LATE ~3h; 12:07 run missed by scheduler)
+- Strategy: close SOL long (z -1.10), hold long ADA +$70 (z -1.94), hold short DOT -$64 (z +2.67); other 9 flat.
+- Decision: approve all; late run traded straight to plan, no catch-up. news_check 0 RED / 0 AMBER; coindesk down; PPI Tue 13:30 outside hold. SOL held ~3h past its 12:00 exit (stale hold, logged).
+- Fills: SOL close sell 1/1 maker; 0 opens needed, 0 blocked, 0 STOP PROBLEM; ADA + DOT carry SL. Maker share 77% cumulative.
+- P&L since v9 start +$92.75 (+46.4%), ~-$17 from peak.
