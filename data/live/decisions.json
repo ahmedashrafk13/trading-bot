@@ -1,1 +1,10 @@
-{"run_id": "2026-12-13 18:12", "decisions": [{"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z -2.17, 0 RED/AMBER, no event risk in hold"}]}
+{
+  "run_id": "2026-12-14 00:12",
+  "decisions": [
+    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd short-heavy z-1.53, no event risk (0 RED/AMBER)"},
+    {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-2.08, hold continues, no event risk"},
+    {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+1.55, no event risk"}
+  ],
+  "claude_trades": [],
+  "keep": []
+}
