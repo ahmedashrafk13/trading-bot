@@ -1,9 +1,9 @@
 {
-  "run_id": "2026-12-14 00:12",
+  "run_id": "2026-12-14 06:15",
   "decisions": [
-    {"symbol": "XRPUSDT", "action": "approve", "reason": "crowd short-heavy z-1.53, no event risk (0 RED/AMBER)"},
-    {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-2.08, hold continues, no event risk"},
-    {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+1.55, no event risk"}
+    {"symbol": "SOLUSDT", "action": "approve", "reason": "crowd short-heavy z-1.5; AMBER Hylo $9.9M exploit is a 23h-old app-level hack, not SOL/perp risk"},
+    {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-2.15, no event risk found"},
+    {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+1.88, no event risk found"}
   ],
   "claude_trades": [],
   "keep": []

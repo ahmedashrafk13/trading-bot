@@ -2579,3 +2579,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-14 00:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-14 00:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-14 00:12,DOTUSDT,-63.88,-63.88,approve,crowd long-heavy z+1.55; no event risk,114.3,0.5596,1.0,0.01407
+2026-12-14 06:15,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,SOLUSDT,69.93,69.93,approve,crowd short-heavy z-1.5; AMBER Hylo $9.9M exploit is a 23h-old app-level hack; not SOL/perp risk,1.2,58.1,0.0,0.04218
+2026-12-14 06:15,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,XRPUSDT,0.00,0.00,approve,,105,0.7893,1.0,0.01823
+2026-12-14 06:15,DOGEUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,ADAUSDT,69.64,69.64,approve,crowd short-heavy z-2.15; no event risk found,0,0,,0.00000
+2026-12-14 06:15,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,LINKUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 06:15,DOTUSDT,-63.88,-63.88,approve,crowd long-heavy z+1.88; no event risk found,0,0,,0.00000
