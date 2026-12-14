@@ -2603,3 +2603,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-14 15:10,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-14 15:10,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-14 15:10,DOTUSDT,-63.88,-63.88,approve,crowd long-heavy z+2.67; no event risk found (0 RED/0 AMBER),0,0,,0.00000
+2026-12-14 18:12,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,DOGEUSDT,69.08,69.08,approve,crowd short-heavy z-1.57; 0 RED/AMBER,1477,0.04675,1.0,0.01519
+2026-12-14 18:12,ADAUSDT,74.84,74.84,approve,crowd short-heavy z-1.87; no event risk,53,0.1206,0.0,0.00387
+2026-12-14 18:12,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,LINKUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,LTCUSDT,65.24,65.24,approve,crowd short-heavy z-1.61; no event risk,1.6,39.78,0.0,0.03851
+2026-12-14 18:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-14 18:12,DOTUSDT,-63.88,-63.88,approve,crowd long-heavy z+3.17; no event risk,0,0,,0.00000
