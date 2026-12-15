@@ -2615,3 +2615,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-14 18:12,LTCUSDT,65.24,65.24,approve,crowd short-heavy z-1.61; no event risk,1.6,39.78,0.0,0.03851
 2026-12-14 18:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-14 18:12,DOTUSDT,-63.88,-63.88,approve,crowd long-heavy z+3.17; no event risk,0,0,,0.00000
+2026-12-15 15:36,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,ETHUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,SOLUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,DOGEUSDT,69.08,69.08,approve,crowd short-heavy z-1.55; no event risk,0,0,,0.00000
+2026-12-15 15:36,ADAUSDT,74.84,74.84,approve,crowd short-heavy z-2.42; no event risk,0,0,,0.00000
+2026-12-15 15:36,AVAXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,LINKUSDT,81.19,81.19,approve,crowd short-heavy z-1.54; NYSE-data headline is INFO only,11.7,6.927,1.0,0.01621
+2026-12-15 15:36,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-15 15:36,DOTUSDT,-67.92,-67.92,approve,crowd long-heavy z+1.90; no event risk,10.2,0.5457,0.0,0.00306

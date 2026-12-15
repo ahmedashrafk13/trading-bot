@@ -1039,3 +1039,9 @@
 - Decision: approve all. news_check 0 RED / 0 AMBER, 9/10 sources (coindesk down); PPI Tue 13:30 is outside the hold.
 - Fills: 3 opens, DOGE maker, ADA top-up + LTC taker (1/3 groups maker; cumulative 77%); 0 blocked, 0 STOP PROBLEM; all 4 positions carry SL.
 - P&L since v9 start +$92.65 (+46.3%), ~-$17 from peak.
+
+## 2026-12-15 15:36 UTC (12:00 bar, ~3.5h LATE; 12-15 00:00 and 06:00 bars MISSED - 18:00 book held ~21h)
+- Strategy: longs DOGE +$69 (z -1.55), ADA +$75 (z -2.42), new LINK +$81 (z -1.54); DOT short -$68 (z +1.90); other 8 flat. LTC long from 12-14 18:00 was already flat on arrival (closed while unattended; not found in recent fills).
+- Decision: approve all, traded straight to the current plan (no catch-up). news_check 0 RED / 0 AMBER, 9/10 sources (coindesk down); Retail Sales Wed 13:30 outside the hold.
+- Fills: 2 opens, LINK maker, DOT top-up taker (1/2 maker; cumulative 77%); 0 blocked, 0 STOP PROBLEM; all 4 positions carry SL.
+- P&L since v9 start +$89.11 (+44.6%), ~-$21 from peak.
