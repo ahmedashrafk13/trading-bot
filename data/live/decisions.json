@@ -1,1 +1,5 @@
-{"run_id": "2026-12-16 15:28", "decisions": []}
+{"run_id": "2026-12-16 18:22", "decisions": [
+ {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-1.73, no event flags"},
+ {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-1.81, no event flags"},
+ {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+1.66, no event flags"}
+], "claude_trades": [], "keep": []}
