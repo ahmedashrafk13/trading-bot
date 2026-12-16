@@ -1,12 +1,11 @@
 {
-  "run_id": "2026-12-15 18:12",
+  "run_id": "2026-12-16 06:10",
   "decisions": [
-    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-1.62, no event risk"},
-    {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-2.37, no event risk"},
-    {"symbol": "AVAXUSDT", "action": "approve", "reason": "crowd short-heavy z-1.51, no event risk"},
-    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-2.11; NYSE data headline is INFO only"},
-    {"symbol": "TRXUSDT", "action": "approve", "reason": "crowd long-heavy z+1.57, no event risk"},
-    {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+2.55, no event risk"}
+    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-1.68, no event risk in hold"},
+    {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-2.01, no event risk in hold"},
+    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-1.76, NYSE data headline is INFO only"},
+    {"symbol": "TRXUSDT", "action": "approve", "reason": "crowd long-heavy z+1.93, no event risk in hold"},
+    {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+2.72, no event risk in hold"}
   ],
   "claude_trades": [],
   "keep": []

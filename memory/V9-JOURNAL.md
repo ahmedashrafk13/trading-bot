@@ -1051,3 +1051,9 @@
 - Decision: approve all. news_check 0 RED / 0 AMBER, 9/10 sources (coindesk down); LINK NYSE-data headline INFO only; Retail Sales Wed 13:30 outside the hold.
 - Fills: 5 groups (3 trims + AVAX open + DOT top-up), 3/5 maker (DOGE, ADA trims taker; cumulative 77%). TRX short BLOCKED by margin_cap ($109.65 > $100) - rail working. 0 STOP PROBLEM; all 5 positions carry SL.
 - P&L since v9 start +$93.23 (+46.6%), ~-$17 from peak.
+
+## 2026-12-16 06:10 UTC (06:00 bar, on time)
+- Strategy: longs DOGE +$69 (z -1.68), ADA +$75 (z -2.01), LINK +$81 (z -1.76); shorts TRX -$170 (z +1.93), DOT -$68 (z +2.72); AVAX closed (z -1.38); other 6 flat.
+- Decision: approve all. news_check 0 RED / 2 AMBER (Retail Sales 13:30 UTC, after this hold ends), 9/10 sources (coindesk down); LINK NYSE-data headline INFO only.
+- Fills: 6 groups (AVAX close + 5 top-ups/opens incl. TRX short), 4/6 maker (LINK, DOT taker; cumulative 77%). 0 BLOCKED, 0 STOP PROBLEM; all 5 positions carry SL.
+- P&L since v9 start +$90.77 (+45.4%), ~-$19 from peak.
