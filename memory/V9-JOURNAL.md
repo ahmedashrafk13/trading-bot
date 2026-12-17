@@ -1075,3 +1075,9 @@
 - Decision: approve all, traded straight to current plan (no catch-up). news_check 0 RED / 0 AMBER, 9/10 sources (coindesk down).
 - Fills: closed DOT short (125.4) and ADA long (619), opened LINK long 9.8 - all maker (3/3). 0 BLOCKED, 0 STOP PROBLEM; LINK/DOGE carry SL. Cumulative maker share 77%.
 - P&L since v9 start +$93.20 (+46.6%), ~-$16 from peak.
+
+## 2026-12-17 18:12 UTC (18:00 bar, on time)
+- Strategy: longs ETH +$69 (z -2.31), SOL +$70 (z -1.55), DOGE +$69 (z -1.52, held), LINK +$75 (z -1.67, held); shorts AVAX -$75 (z +2.28), DOT -$65 (z +1.54); other 6 flat.
+- Decision: approve all. news_check 0 RED / 2 AMBER (ETH: EF elliptic-curve research headlines - not contract event risk), 9/10 sources (coindesk down).
+- Fills: opened ETH long 0.04, AVAX short 12.3, DOT short 111.1 (maker), SOL long 1.1 (taker) - maker 3/4. 0 BLOCKED, 0 STOP PROBLEM; all 6 positions carry SL. Cumulative maker share 77%.
+- P&L since v9 start +$94.89 (+47.4%), ~-$15 from peak.

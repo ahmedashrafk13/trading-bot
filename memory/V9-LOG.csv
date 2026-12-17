@@ -2687,3 +2687,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-17 15:13,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-17 15:13,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-17 15:13,DOTUSDT,0.00,0.00,approve,,125.4,0.5846,1.0,0.01466
+2026-12-17 18:12,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-17 18:12,ETHUSDT,68.53,68.53,approve,AMBER is EF crypto-research headline; not contract event risk; crowd short-heavy z-2.31,0.04,1489.07,1.0,0.01191
+2026-12-17 18:12,SOLUSDT,69.79,69.79,approve,INFO only; no event risk,1.1,58.44,0.0,0.03536
+2026-12-17 18:12,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-17 18:12,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-17 18:12,DOGEUSDT,69.08,69.08,approve,no event risk,0,0,,0.00000
+2026-12-17 18:12,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-17 18:12,AVAXUSDT,-74.92,-74.92,approve,INFO only; crowd long-heavy z+2.28,12.3,6.037,1.0,0.01485
+2026-12-17 18:12,LINKUSDT,74.68,74.68,approve,INFO only; no event risk,0,0,,0.00000
+2026-12-17 18:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-17 18:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-17 18:12,DOTUSDT,-64.61,-64.61,approve,no event risk,111.1,0.5805,1.0,0.01290
