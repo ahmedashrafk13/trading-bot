@@ -1069,3 +1069,9 @@
 - Decision: approve all. news_check 0 RED / 0 AMBER, 9/10 sources (coindesk down); LINK/Curve oracle headline INFO only.
 - Fills: closed LINK long (11.5) and TRX short (604), both maker (2/2); no opens needed. 0 BLOCKED, 0 STOP PROBLEM; DOT/ADA/DOGE all carry SL. Cumulative maker share 77%.
 - P&L since v9 start +$87.21 (+43.6%), ~-$22 from peak.
+
+## 2026-12-17 15:13 UTC (12:00 bar, ~3h late; 12-17 00:00 and 06:00 bars missed - DOGE/ADA longs + DOT short held ~21h)
+- Strategy: longs DOGE +$69 (z -1.64), LINK +$75 (z -1.60); ADA (z -1.19) and DOT (z +0.98) drop below threshold -> flat; other 8 flat.
+- Decision: approve all, traded straight to current plan (no catch-up). news_check 0 RED / 0 AMBER, 9/10 sources (coindesk down).
+- Fills: closed DOT short (125.4) and ADA long (619), opened LINK long 9.8 - all maker (3/3). 0 BLOCKED, 0 STOP PROBLEM; LINK/DOGE carry SL. Cumulative maker share 77%.
+- P&L since v9 start +$93.20 (+46.6%), ~-$16 from peak.

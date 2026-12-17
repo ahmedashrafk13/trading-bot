@@ -1,5 +1,9 @@
-{"run_id": "2026-12-16 18:22", "decisions": [
- {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-1.73, no event flags"},
- {"symbol": "ADAUSDT", "action": "approve", "reason": "crowd short-heavy z-1.81, no event flags"},
- {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long-heavy z+1.66, no event flags"}
-], "claude_trades": [], "keep": []}
+{
+  "run_id": "2026-12-17 15:13",
+  "decisions": [
+    {"symbol": "DOGEUSDT", "action": "approve", "reason": "crowd short-heavy z-1.64, 0 RED/AMBER news, no event risk found"},
+    {"symbol": "LINKUSDT", "action": "approve", "reason": "crowd short-heavy z-1.60, 0 RED/AMBER news, no event risk found"}
+  ],
+  "claude_trades": [],
+  "keep": []
+}
