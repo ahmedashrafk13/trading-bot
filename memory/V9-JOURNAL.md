@@ -1088,3 +1088,9 @@
 - Decision: approve all. news_check 0 RED / 0 AMBER, 8/10 sources (binance_delist, coindesk down; AVAX/DOT are majors, no delisting seen).
 - Fills: closed ETH 0.04, SOL 1.1, LINK 9.8 (maker), DOGE 1552 (taker) - maker 3/4. 0 BLOCKED, 0 STOP PROBLEM; AVAX/DOT carry SL. Cumulative maker share 77%.
 - P&L since v9 start +$94.22 (+47.1%), ~-$16 from peak.
+
+## 2026-12-18 18:12 UTC
+- Strategy: new ETH long +$66 (z -2.0); keep AVAX short -$75 (z +2.15) and DOT short -$65 (z +2.61), already held; other 9 flat.
+- Decision: approve all. news_check 0 RED / 0 AMBER (ETH INFO only), 8/10 sources (binance_delist, coindesk down; all three are majors, no delisting seen).
+- Fills: opened ETH 0.04 @ 1499.47 (maker, $60 - lot-step rounding vs $66 target). 0 BLOCKED, 0 STOP PROBLEM; ETH/AVAX/DOT all carry SL. Cumulative maker share 77%.
+- P&L since v9 start +$93.34 (+46.7%), ~-$16 from peak.
