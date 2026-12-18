@@ -1,12 +1,8 @@
 {
-  "run_id": "2026-12-17 18:12",
+  "run_id": "2026-12-18 17:10",
   "decisions": [
-    {"symbol": "ETHUSDT", "action": "approve", "reason": "AMBER is EF crypto-research headline, not contract event risk; crowd short-heavy z-2.31"},
-    {"symbol": "SOLUSDT", "action": "approve", "reason": "INFO only; no event risk"},
-    {"symbol": "DOGEUSDT", "action": "approve", "reason": "no event risk"},
-    {"symbol": "AVAXUSDT", "action": "approve", "reason": "INFO only; crowd long-heavy z+2.28"},
-    {"symbol": "LINKUSDT", "action": "approve", "reason": "INFO only; no event risk"},
-    {"symbol": "DOTUSDT", "action": "approve", "reason": "no event risk"}
+    {"symbol": "AVAXUSDT", "action": "approve", "reason": "crowd long z +2.20, 0 RED/0 AMBER, no event risk found"},
+    {"symbol": "DOTUSDT", "action": "approve", "reason": "crowd long z +2.86, 0 RED/0 AMBER, no event risk found"}
   ],
   "claude_trades": [],
   "keep": []

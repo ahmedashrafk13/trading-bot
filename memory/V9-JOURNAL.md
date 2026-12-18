@@ -1081,3 +1081,10 @@
 - Decision: approve all. news_check 0 RED / 2 AMBER (ETH: EF elliptic-curve research headlines - not contract event risk), 9/10 sources (coindesk down).
 - Fills: opened ETH long 0.04, AVAX short 12.3, DOT short 111.1 (maker), SOL long 1.1 (taker) - maker 3/4. 0 BLOCKED, 0 STOP PROBLEM; all 6 positions carry SL. Cumulative maker share 77%.
 - P&L since v9 start +$94.89 (+47.4%), ~-$15 from peak.
+
+## 2026-12-18 17:10 UTC (12:00 bar, ~5h LATE; 00:00 and 06:00 bars MISSED)
+- Missed bars: 12-18 00:00 and 06:00 never ran; 12-17 18:00 book (ETH/SOL/DOGE/LINK longs, AVAX/DOT shorts) held ~23h. Traded straight to current plan, no catch-up.
+- Strategy: shorts AVAX -$75 (z +2.20), DOT -$65 (z +2.86), both already held; other 10 flat -> close ETH/SOL/DOGE/LINK longs.
+- Decision: approve all. news_check 0 RED / 0 AMBER, 8/10 sources (binance_delist, coindesk down; AVAX/DOT are majors, no delisting seen).
+- Fills: closed ETH 0.04, SOL 1.1, LINK 9.8 (maker), DOGE 1552 (taker) - maker 3/4. 0 BLOCKED, 0 STOP PROBLEM; AVAX/DOT carry SL. Cumulative maker share 77%.
+- P&L since v9 start +$94.22 (+47.1%), ~-$16 from peak.

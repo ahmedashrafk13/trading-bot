@@ -2699,3 +2699,15 @@ run_utc,symbol,strategy_usd,final_usd,action,reason,filled_qty,avg_price,maker,f
 2026-12-17 18:12,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-17 18:12,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
 2026-12-17 18:12,DOTUSDT,-64.61,-64.61,approve,no event risk,111.1,0.5805,1.0,0.01290
+2026-12-18 17:10,BTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-18 17:10,ETHUSDT,0.00,0.00,approve,,0.04,1493.5,1.0,0.01195
+2026-12-18 17:10,SOLUSDT,0.00,0.00,approve,,1.1,56.78,1.0,0.01249
+2026-12-18 17:10,BNBUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-18 17:10,XRPUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-18 17:10,DOGEUSDT,0.00,0.00,approve,,1552,0.04689,0.0,0.04003
+2026-12-18 17:10,ADAUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-18 17:10,AVAXUSDT,-74.92,-74.92,approve,crowd long z +2.20; 0 RED/0 AMBER; no event risk found,0,0,,0.00000
+2026-12-18 17:10,LINKUSDT,0.00,0.00,approve,,9.8,7.791,1.0,0.01527
+2026-12-18 17:10,LTCUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-18 17:10,TRXUSDT,0.00,0.00,approve,,0,0,,0.00000
+2026-12-18 17:10,DOTUSDT,-64.61,-64.61,approve,crowd long z +2.86; 0 RED/0 AMBER; no event risk found,0,0,,0.00000
