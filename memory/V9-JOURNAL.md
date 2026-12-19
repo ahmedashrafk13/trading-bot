@@ -1094,3 +1094,8 @@
 - Decision: approve all. news_check 0 RED / 0 AMBER (ETH INFO only), 8/10 sources (binance_delist, coindesk down; all three are majors, no delisting seen).
 - Fills: opened ETH 0.04 @ 1499.47 (maker, $60 - lot-step rounding vs $66 target). 0 BLOCKED, 0 STOP PROBLEM; ETH/AVAX/DOT all carry SL. Cumulative maker share 77%.
 - P&L since v9 start +$93.34 (+46.7%), ~-$16 from peak.
+
+## 2026-12-19 00:12 UTC
+- RUN ABORTED: `v9.py plan` and `status` both fail - Bybit retCode 33004 "Your api key has expired". No plan, no decisions, no orders (entries or exits).
+- Book left as of 2026-12-18 18:12: ETH long 0.04, AVAX short, DOT short - all had exchange-side SL then; could not re-verify or close them this run (6h hold overruns until the key is renewed).
+- OWNER ACTION: renew the Bybit DEMO API key in .env. Last known P&L since v9 start +$93.34 (+46.7%).
