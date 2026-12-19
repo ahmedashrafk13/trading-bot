@@ -1099,3 +1099,8 @@
 - RUN ABORTED: `v9.py plan` and `status` both fail - Bybit retCode 33004 "Your api key has expired". No plan, no decisions, no orders (entries or exits).
 - Book left as of 2026-12-18 18:12: ETH long 0.04, AVAX short, DOT short - all had exchange-side SL then; could not re-verify or close them this run (6h hold overruns until the key is renewed).
 - OWNER ACTION: renew the Bybit DEMO API key in .env. Last known P&L since v9 start +$93.34 (+46.7%).
+
+## 2026-12-19 06:11 UTC
+- RUN ABORTED again: `v9.py plan` and `status` fail - Bybit retCode 33004 "Your api key has expired". No plan, no decisions, no orders.
+- Book still unverified since 2026-12-18 18:12 (ETH long 0.04, AVAX short, DOT short, each with exchange-side SL then); now ~12h past its 6h hold.
+- OWNER ACTION (2nd run in a row): renew the Bybit DEMO API key in .env. Last known P&L since v9 start +$93.34 (+46.7%).
