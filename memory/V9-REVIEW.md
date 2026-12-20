@@ -424,3 +424,33 @@ the 09-27 06:00 close)
 - P5 (tooling, open, extended): `scorecard` should (a) score stale-hold hours and missed bars, (b) mark late runs from their actual fill time, not the bar close, (c) score a bar once when two runs hit it. Test: week 12 scored strategy-alone should move from -$21.20 toward live -$4.37 net + fees/funding; the 12-08 00/06 stale window should show ~-$10.
 - P6 (tooling, new, small): make `execute` idempotent per bar (skip logging zero-qty rows when the book is already at target for a bar already executed), so accidental re-runs cannot pollute V9-LOG.csv.
 - P1, P2, P4 (open, unchanged).
+
+## 2026-12-20 — week 13 (v9 live since 2026-09-24 15:54 UTC, ~87.1d; review ran ~18:10 UTC, ~9.5h LATE)
+
+**Measure** (Bybit API key EXPIRED since the 12-19 00:12 run: `status` and `scorecard` fail on retCode 33004. Scorecard was run read-only with the wallet/drawdown_guard call stubbed out; P&L is the last journal mark + a public-price estimate for the unmanaged book.)
+- P&L since v9 start: last verified **+$93.34 (+46.7%)** at 12-18 18:12; estimated now **~+$94.7 (~+47.3%)** (stale book marked on public Bybit 1h bars, funding not counted). This week **~+$0.8** (-$0.54 verified to 12-18 18:12, ~+$1.35 since). From peak (+$109.87, 12-09): **~-$15**. Peak/loss guard could not be checked live.
+- Book unmanaged since 12-18 18:12 (~48h): ETH long 0.04 (entry 1499.47, now ~1543.7), AVAX short 12.3 (6.037, now ~6.014), DOT short 111.1 (0.5805, now ~0.5889). Highs/lows since then never reached the ~9.5% stops (ETH SL ~1357, AVAX ~6.61, DOT ~0.636), so all three are most likely still open; not verified on the account.
+- Scorecard: 224 runs / 2724 decisions (+16 runs). Strategy alone **+$38.87** gross (was +$51.17; week **-$12.30**), with Claude +$37.81, **value-add -$1.07** (87 changed, 38 helped) - unchanged since 10-19; all `approve*0.96` margin scaling, 0 discretionary, 0 NEWS: (every V9-LOG row this week `approve`).
+- Maker-fill share **77% over 509 groups** (assumed 70%); several taker market fallbacks on opens (12-14 XRP/SOL/LTC/ADA, 12-15 DOT/DOGE/ADA).
+- Paper (frozen, vol 0.80, 2.4x): 30d **+42.5%** (DD -12.7%), 60d **+78.6%** (DD -12.7%), 90d **+57.5%** (DD -27.1%); ~20 trades/wk.
+- Live vs paper: since start +47% (~87d) vs paper 90d +57.5% → gap **~10 pts**. Last ~30d live ~+$90 (11-22 +$4.95 → ~+$94.7) ≈ +45% vs paper 30d +42.5% → on par. Last ~60d live ~+49 pts (10-21 ~-$4) vs paper +78.6% → ~30 pts, the late-Oct/Nov missed bars already reported.
+- Scored vs live still do not reconcile (scored strategy-alone -$12.30 vs live ~-$0.5 verified): same P5 causes (late runs marked to the full bar; stale-hold and missed bars unscored).
+- Market: crowd short-heavy on alts most of the week (ADA z to -2.42, DOGE/LINK/ETH long signals), DOT crowd long (z to +3.17); book oscillated $90-95, flat week.
+
+**Judge**
+- 90d paper +57.5% > -25% → inside (above) tested range, **no EDGE ALERT**.
+- Loss guard: last known +46.7%, far from -35% REVIEW; but `drawdown_guard` cannot run while the key is expired.
+- Maker share 77% ≥ 40% → fee assumption holds.
+- Live vs paper: not "far below" over the last 30d (on par); over 60d still the old missed-bar gap. Not overrides (-$1.07, margin scaling) and not fills (77%).
+- Value-add negative over 224 runs, entirely margin-scaling noise (P4) → no "override less" lesson; no overrides exist.
+- NEWS-driven line: 0 overrides, $0. AMBERs this week (SOL Hylo app exploit 12-14, Retail Sales 12-16, ETH EF research 12-17) correctly approved; 0 RED. Feeds: coindesk down every run, binance_delist on several (8-9/10 sources).
+- **OPS ALERT (new, blocking): Bybit DEMO API key expired** - runs 12-19 00:12, 06:11, 18:12 and 12-20 18:08 aborted cleanly (no orders, no raw-API workaround - correct); 12-19 12:07 and 12-20 00/06/12 have no journal entry at all. 8 bars lost, book unmanaged ~48h at ~1.0x gross with only exchange-side stops.
+- **OPS (scheduler, unchanged):** before the expiry, 15 of 22 bars traded (12-13 12:00 → 12-18 18:00). Missed: 12-15 00/06, 12-16 00, 12-17 00/06, 12-18 00/06 - **again all 00:00/06:00 UTC bars**. Late (≥3h): 12-14 12, 12-15 12, 12-16 12, 12-17 12, 12-18 12 (~5h) - the 12:00 bar is now late every day. Week total 15/30 bars traded. LTC long (12-14 18:00) closed while unattended and was not found in fills - unexplained.
+
+**Proposals (owner decides; none enacted)**
+- **Ops (owner, URGENT, blocking): renew the Bybit DEMO API key in `.env`** (api-demo.bybit.com). Until then no run can trade, exit, verify stops, or run the loss guard. After renewing: run `python scripts/v9.py status` to confirm the ETH/AVAX/DOT legs and their stops, then let the next 6h run trade straight to plan.
+- Strategy: **no change proposed** - paper above the tested range; no lab evidence for a change.
+- Ops (owner, URGENT, repeated 8 weeks): scheduler/PC uptime for 00:07 and 06:07 UTC (05:07/11:07 PKT), and now the 12:07 UTC run firing ~3-5h late daily. Options: keep the PC awake, or move the 6h routine to an always-on host / cloud schedule. Consider a key-expiry reminder (Bybit keys without IP whitelist expire after ~90 days).
+- Ops (dev task, not a scheduled-run edit): `scripts/news_check.py` coindesk / binance_delist sources keep failing.
+- P5 (tooling, open): `scorecard` should score stale holds / missed bars, mark late runs from actual fill time, score a bar once; and should not hard-fail on the wallet call (it needs only the log + public prices - print the scorecard and skip the drawdown line when the key is bad).
+- P6, P1, P2, P4 (open, unchanged).
