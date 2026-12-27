@@ -454,3 +454,30 @@ the 09-27 06:00 close)
 - Ops (dev task, not a scheduled-run edit): `scripts/news_check.py` coindesk / binance_delist sources keep failing.
 - P5 (tooling, open): `scorecard` should score stale holds / missed bars, mark late runs from actual fill time, score a bar once; and should not hard-fail on the wallet call (it needs only the log + public prices - print the scorecard and skip the drawdown line when the key is bad).
 - P6, P1, P2, P4 (open, unchanged).
+
+## 2026-12-27 — week 14 (v9 live since 2026-09-24 15:54 UTC, ~94.3d; review ran ~17:31 UTC, ~8.9h LATE)
+
+**Measure** (Bybit DEMO key still unusable: expired 33004 from 12-19 00:12, replacement in `.env` since 12-24 16:16 UTC rejected with 10003 "API key is invalid". `status` and `scorecard` fail; scorecard re-run read-only from a scratch wrapper with `drawdown_guard` stubbed - no repo script edited. P&L = last verified journal mark + public-price estimate.)
+- P&L since v9 start: last verified **+$93.34 (+46.7%)** at 12-18 18:12; estimated now **~+$105 (~+52.7%)** - unmanaged book marked on public Bybit 1h bars, funding not counted. This week **~+$10.7** (from last week's ~+$94.7 estimate). From peak (+$109.87, 12-09): **~-$5**. Peak/loss guard could not be checked live.
+- Book unmanaged since 12-18 18:12 (~8.9 days): ETH long 0.04 (entry 1499.47, now ~1597, low 1445 vs SL ~1357) **~+$3.9**; AVAX short 12.3 (6.037, now ~5.77, high 6.22 vs SL ~6.61) **~+$3.3**; DOT short 111.1 (0.5805, now ~0.537, high 0.604 vs SL ~0.636) **~+$4.8**. No stop touched on 1h highs/lows, so all three most likely still open - not verified on the account.
+- Scorecard: **224 runs / 2724 decisions (+0 runs)**. Strategy alone **+$38.87** gross, with Claude +$37.81, **value-add -$1.07** (87 changed, 38 helped) - unchanged; all `approve*0.96` margin scaling, 0 discretionary, 0 NEWS:.
+- Maker-fill share **77% over 509 groups** (unchanged, no fills this week).
+- Paper (frozen, vol 0.80, 2.4x): 30d **+13.7%** (DD -13.7%), 60d **+82.5%** (DD -13.7%), 90d **+56.5%** (DD -27.1%); ~19 trades/wk.
+- Live vs paper: since start ~+53% est (~94d) vs paper 90d +56.5% → gap **~4 pts**, but only because the stale book happened to drift in our favour; the bot captured none of the paper's last-30d +13.7% (0 bars traded).
+
+**Judge**
+- 90d paper +56.5% > -25% → inside (above) tested range, **no EDGE ALERT**.
+- Loss guard: last known +46.7% (est ~+52.7%), far from -35% REVIEW; `drawdown_guard` cannot run while the key is invalid.
+- Maker share 77% ≥ 40% → fee assumption holds (no new data).
+- Live vs paper: not "far below" in total; the frozen book's drift masks a full week of missed trading. Not overrides (-$1.07, margin scaling), not fills.
+- Value-add negative over 224 runs, entirely margin-scaling noise (P4) → no "override less" lesson; no overrides exist.
+- NEWS-driven line: 0 overrides, $0 (no runs reached the news check).
+- **OPS ALERT (blocking, week 2): no trading since 12-18 18:12.** 0 of 28 bars traded this week (0 of ~56 since 12-19). ~24 runs aborted cleanly with a journal entry (correct: no orders, no raw-API/gate workaround); a few slots (e.g. 12-25 06:00, 12-26 00:00) have no journal entry at all; 12:07 UTC runs still fire ~3-5h late. Book has carried ~1.0x gross with only exchange-side stops for ~9 days.
+
+**Proposals (owner decides; none enacted)**
+- **Ops (owner, URGENT, blocking): fix the Bybit key.** The key put in `.env` on 12-24 is rejected as invalid (10003). Create it with Bybit in **Demo Trading** mode (it must work on api-demo.bybit.com, not mainnet/testnet), Contract/Derivatives read+write, paste with no stray spaces/quotes. Then run `python scripts/v9.py status` to confirm the ETH/AVAX/DOT legs and stops; the next 6h run trades straight to plan.
+- Strategy: **no change proposed** - paper above the tested range; no lab evidence for a change.
+- Ops (owner, repeated 9 weeks): scheduler/PC uptime (00:07/06:07 UTC misses; 12:07 UTC 3-5h late). Add a key-expiry reminder (~90 days for keys without an IP whitelist).
+- Ops (dev task): `scripts/news_check.py` coindesk / binance_delist sources keep failing.
+- P5 (tooling, open): `scorecard` should score stale holds / missed bars, mark late runs from fill time, score a bar once, and **not hard-fail on the wallet call** (this review needed a scratch stub again). Test: this week's stale-hold line should show ~+$12.
+- P6, P1, P2, P4 (open, unchanged).

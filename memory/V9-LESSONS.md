@@ -33,9 +33,10 @@ file, and only from scorecard numbers, never from a single trade.
 - 2026-12-20: maker share 77% over 509 groups (backtest assumed 70%); single
   runs dip on fast markets (0% on 12-12 00:12, 43% on 12-09 00:40) - maker-first
   limits still work; keep them.
-- 2026-12-20: paper (vol 0.80, 2.4x) 30d +42.5% / 60d +78.6% / 90d +57.5%
-  (DD -27.1%), far above the tested range's middle. A hot quarter does not
-  change the -40..-50% DD expectation. Keep 9.5% stops and plan sizing.
+- 2026-12-27: paper (vol 0.80, 2.4x) 30d +13.7% / 60d +82.5% / 90d +56.5%
+  (DD -27.1%), still above the tested range's middle; the 30d pace has cooled
+  from +42.5%. A hot quarter does not change the -40..-50% DD expectation.
+  Keep 9.5% stops and plan sizing.
 - 2026-12-13: news_check RED false positives are common: BNB RED on ~10 runs
   12-05..12-10 (BNB Chain token migration, then Bybit BSC v1.8.2 wallet-side
   upgrade) and SOL RED 12-06 (ZETA token migration onto Solana). Approving
@@ -48,8 +49,12 @@ file, and only from scorecard numbers, never from a single trade.
 - 2026-12-20: coindesk down on every run, binance_delist on several
   (8-9/10 sources) - say so when down, and check delistings
   manually (WebSearch) for non-majors.
-- 2026-12-20: Bybit key expired (retCode 33004) from the 12-19 00:12 run.
-  Aborting cleanly - no orders, no raw-API or gate workaround, journal entry
-  with OWNER ACTION - was right; keep doing exactly that. Stops stay on the
-  exchange; once the key works, run `status` first to verify legs and stops,
-  then trade straight to the current plan (no catch-up).
+- 2026-12-27: Bybit key expired (33004) from 12-19 00:12; the replacement
+  (.env changed 12-24 16:16 UTC) is rejected as invalid (10003) - 0 of 56
+  bars traded 12-19..12-27. Aborting cleanly (no orders, no raw-API or gate
+  workaround, journal entry with OWNER ACTION) is right; keep doing exactly
+  that, retry once, do not touch .env. Stops stay on the exchange; once the
+  key works, run `status` first to verify legs and stops, then trade straight
+  to the current plan (no catch-up). The ~8-day stale ETH long / AVAX+DOT
+  shorts drifted ~+$12 on public prices (stops never touched) - luck, not a
+  reason to hold stale positions.
