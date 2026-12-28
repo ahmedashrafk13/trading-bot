@@ -1239,3 +1239,8 @@
 - RUN ABORTED: `v9.py plan` and `status` fail - Bybit retCode 10003 "API key is invalid" (retried once; .env unchanged since 2026-12-24 16:16 UTC). No plan, no decisions, no orders.
 - Book unverified since 2026-12-18 18:12 (ETH long 0.04, AVAX short, DOT short, each with exchange-side SL then); now ~9 days past its 6h hold.
 - OWNER ACTION (29th logged abort): replace the key with one created in Bybit DEMO-trading mode (for api-demo.bybit.com), Contract read/write, no stray spaces. Last known P&L since v9 start +$93.34 (+46.7%).
+
+## 2026-12-28 05:00 UTC (00:07 slot, fired ~4.9h late)
+- RUN ABORTED: `v9.py plan` and `status` fail - Bybit retCode 10003 "API key is invalid" (.env unchanged since 2026-12-24). No plan, no decisions, no orders.
+- Book unverified since 2026-12-18 18:12 (ETH long 0.04, AVAX short, DOT short, each with exchange-side SL then); now ~9.5 days past its 6h hold.
+- OWNER ACTION (30th logged abort): replace the key with one created in Bybit DEMO-trading mode (for api-demo.bybit.com), Contract read/write, no stray spaces. Last known P&L since v9 start +$93.34 (+46.7%).
